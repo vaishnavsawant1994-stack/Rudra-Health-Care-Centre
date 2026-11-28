@@ -31,7 +31,7 @@ test("homepage search and About navigation reach published information at deskto
     await aboutNavigation;
     await expect(page.getByRole("heading", { level: 1, name: "About Rudra Health Care Centre" })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Rudra and Metropolis Healthcare" })).toBeVisible();
-    await expect(page.locator(".r-partner:visible").getByText("Partner and accreditation claims require authorization", { exact: true })).toBeVisible();
+    await expect(page.locator(".r-partnership .r-partner").getByText("Partner and accreditation claims require authorization", { exact: true })).toBeVisible();
     await expect(page.getByRole("link", { name: "Contact Rudra", exact: true })).toHaveAttribute("href", "/contact");
     await noHorizontalOverflow(page);
   }
@@ -69,12 +69,14 @@ test("home collection area information and FAQ controls preserve safe request wo
     const faqResponse = await page.goto("/faq");
     expect(faqResponse?.status(), `FAQ route at ${viewport.name}`).toBe(200);
     await expect(page.getByRole("heading", { level: 1, name: "How can we help you?" })).toBeVisible();
-    const faqSearch = page.getByRole("searchbox", { name: "Search questions", exact: true });
+    const faqAnswers = page.locator(".ref-faq-answers");
+    const shortcut = page.locator(".ref-faq-popular-list").getByRole("link", { name: "Does a booking request confirm an appointment?" });
+    await expect(shortcut).toBeVisible();
+    const faqSearch = faqAnswers.getByRole("searchbox", { name: "Search questions", exact: true });
     await faqSearch.focus();
     await faqSearch.fill("Does a booking request confirm an appointment?");
-    await expect(page.getByRole("status")).toContainText("1 answer found");
-    await expect(page.locator(".public-faq dd")).toContainText("It does not create an appointment, reserve a slot, confirm a fee or start payment.");
-    const shortcut = page.locator(".ref-faq-popular-list").getByRole("link", { name: "Does a booking request confirm an appointment?" });
+    await expect(faqAnswers.getByRole("status")).toContainText("1 answer found");
+    await expect(faqAnswers.locator(".public-faq dd")).toContainText("It does not create an appointment, reserve a slot, confirm a fee or start payment.");
     const target = await shortcut.getAttribute("href");
     expect(target).toMatch(/^#faq-/);
     await shortcut.focus();
