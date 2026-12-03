@@ -10,8 +10,8 @@
     "missing": 0
   },
   "functionalVerification": {
-    "pathVerified": 55,
-    "routeRendered": 12,
+    "pathVerified": 58,
+    "routeRendered": 9,
     "restrictionVerified": 3,
     "notAssessed": 108,
     "evidenceFile": "docs/SCREEN_FUNCTIONAL_EVIDENCE.json",
@@ -371,19 +371,19 @@
       },
       {
         "id": "W001",
-        "status": "BROWSER_ROUTE_RENDERED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-        "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-        "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-        "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+        "status": "FUNCTIONAL_PATH_VERIFIED",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47060858101",
+        "evidenceRecordCommit": "ed12c8b5de6280183f3d18df48f89b7eb5319eb0",
+        "evidence": "On commit ed12c8b, Chromium searched the published synthetic catalogue from the homepage by keyboard, opened the results, followed About navigation and verified the role/disclosure and contact link at desktop, tablet and mobile sizes; no horizontal overflow occurred.",
+        "limitations": "Scoped route and interaction path only. Full control coverage, comprehensive accessibility, approved-reference visual parity and Owner/QA review remain pending."
       },
       {
         "id": "W002",
-        "status": "BROWSER_ROUTE_RENDERED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-        "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-        "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-        "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+        "status": "FUNCTIONAL_PATH_VERIFIED",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47060858101",
+        "evidenceRecordCommit": "ed12c8b5de6280183f3d18df48f89b7eb5319eb0",
+        "evidence": "On commit ed12c8b, Chromium navigated from the homepage and verified the About page role description, centre-reviewed next steps, authorization disclosure and Contact Rudra link at desktop, tablet and mobile sizes; no horizontal overflow occurred.",
+        "limitations": "Scoped route and interaction path only. Full control coverage, Owner/legal approval of claims, comprehensive accessibility, approved-reference visual parity and Owner/QA review remain pending."
       },
       {
         "id": "W003",
@@ -451,11 +451,11 @@
       },
       {
         "id": "W011",
-        "status": "BROWSER_ROUTE_RENDERED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-        "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-        "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-        "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+        "status": "FUNCTIONAL_PATH_VERIFIED",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47060858101",
+        "evidenceRecordCommit": "ed12c8b5de6280183f3d18df48f89b7eb5319eb0",
+        "evidence": "On commit ed12c8b, Chromium checked the non-confirmation/serviceability wording, searched a synthetic published service area, opened the centre's prefilled home-collection request and verified the request remained unconfirmed at desktop, tablet and mobile sizes; no horizontal overflow occurred.",
+        "limitations": "Scoped synthetic path only. No geographic serviceability decision, capacity or confirmed visit exists. Full keyboard/accessibility, approved-reference visual parity and Owner/QA review remain pending."
       },
       {
         "id": "W012",
@@ -540,9 +540,9 @@
       {
         "id": "W022",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-        "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-        "evidence": "Chromium used FAQ search/topic shortcuts; keyboard focus and Enter navigated to the matching answer.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47060858101",
+        "evidenceRecordCommit": "ed12c8b5de6280183f3d18df48f89b7eb5319eb0",
+        "evidence": "On commit ed12c8b, Chromium searched booking/appointment guidance, verified the safe enquiry wording, used keyboard focus and Enter to navigate to the matching answer, tested topic filtering and the no-results state at desktop, tablet and mobile sizes; no horizontal overflow occurred.",
         "limitations": "Scoped public browser path only. Full control coverage, accessibility audit, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
@@ -602,7 +602,7 @@
   },
   "evidenceSource": {
     "generator": "scripts/reconcile-screen-inventory.mjs",
-    "sourceRevision": "1c2e621a2b164959c0765df321985b26f21f6323",
+    "sourceRevision": "ed12c8b5de6280183f3d18df48f89b7eb5319eb0",
     "matrixSha256": "a0c3804a95c9c93459f7122351502cb654c01df23476dba7643adf08a7bc279d"
   }
 }

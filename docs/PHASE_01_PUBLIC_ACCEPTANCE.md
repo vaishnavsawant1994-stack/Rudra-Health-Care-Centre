@@ -1,6 +1,6 @@
 # Phase 01 — Public Website & Discovery (W001–W026)
 
-Checkpoint: 13 November 2026
+Register baseline: 13 November 2026; evidence updated 3 December 2026
 Repository: `rudra-health-os`
 Data used: synthetic fixtures only
 
@@ -20,8 +20,8 @@ Data used: synthetic fixtures only
 
 | ID | Canonical screen | Route | Development status and evidence | Gate / outstanding work | Manual acceptance |
 |---|---|---|---|---|---|
-| W001 | Homepage | `/` | Partial; published catalogue/centre source and page checks. | Screen-level interactions and approved visual comparison. | Pending |
-| W002 | About Rudra & Metropolis relationship | `/about` | Partial; unverified partner/accreditation claims removed. | Owner/legal review and visual acceptance. | Pending |
+| W001 | Homepage | `/` | Partial; synthetic catalogue search submitted by keyboard; results opened; responsive checks at 1280/768/390px. | Remaining page controls, comprehensive accessibility and approved visual comparison. | Pending |
+| W002 | About Rudra & Metropolis relationship | `/about` | Partial; homepage navigation, role description, authorization disclosure and Contact link checked in Chromium at 1280/768/390px. | Owner/legal review of relationship statements, remaining controls, accessibility and visual acceptance. | Pending |
 | W003 | Test catalogue | `/tests` | Partial; published catalogue, search/filter/pagination and loading/error/retry states. | Per-control, keyboard and responsive acceptance. | Pending |
 | W004 | Test detail & preparation | `/tests/[slug]` | Partial; published item/version; no demo fallback. | Review each published item’s approved content and states. | Pending |
 | W005 | Health package catalogue | `/packages` | Partial; published package catalogue; no fake totals/fallback. | Catalogue approval and screen-level acceptance. | Pending |
@@ -30,7 +30,7 @@ Data used: synthetic fixtures only
 | W008 | Booking review & confirmation | `/book/review` | Partial; enquiry handoff, centre-scoped staff review/CRM evidence and synthetic PostgreSQL integration. | Staff UX and end-to-end manual verification. | Pending |
 | W009 | Online payment checkout | `/checkout/[order]` | Restricted; static unavailable state, no provider or payment initiation. | Authorized billing policy and payment provider plus security review. | Pending |
 | W010 | Booking success & next steps | `/booking/success/[id]` | Partial; canonical noindex receipt route shows only the opaque UUID returned after public enquiry acceptance. It does not query or reveal enquiry details. | Enquiry acknowledgement only; no appointment, slot or payment confirmation. Staff/browser acceptance pending. | Pending |
-| W011 | Home sample collection service | `/home-collection` | Partial; published area guidance and centre links; staff confirmation required. | No approved geographic/zone serviceability engine; no reservation. | Pending |
+| W011 | Home sample collection service | `/home-collection` | Partial; synthetic service-area search and centre-prefilled home-collection request verified at 1280/768/390px; wording makes clear that availability and visits are unconfirmed. | No approved geographic/zone serviceability engine; no reservation; broader accessibility and visual acceptance pending. | Pending |
 | W012 | Find centres | `/centres` | Partial; synthetic published directory browser path verified for error/retry, search/no-results and directions; responsive check at 1280/768/390px. | Validate approved centre records; full keyboard/accessibility and visual-reference comparison. | Pending |
 | W013 | Centre profile & serviceability | `/centres/[id]` | Partial; synthetic profile and published-service path verified for retry, package filter, price, detail navigation and booking prefill; responsive check at 1280/768/390px. | Free-text area is informational only; no serviceability decision or capacity. Full accessibility/visual and Owner/QA review pending. | Pending |
 | W014 | Order tracking entry | `/track` | Restricted; privacy-safe explanation/redirect; no order or report lookup. | Identity, order authorization and report-release policy. | Pending |
@@ -41,13 +41,21 @@ Data used: synthetic fixtures only
 | W019 | Doctors & referrals landing | `/doctors` | Partial; enquiry path; doctor CRM conversion and audit tested with synthetic data. | No referral qualification or provider integration claimed. | Pending |
 | W020 | Partner/franchise enquiry | `/partner` | Partial; intentional redirect to `/partners`; partner enquiry and gated inactive conversion tested synthetically. | No approval/agreement implied; authorized partner review required. | Pending |
 | W021 | Contact & help centre | `/contact` | Partial; centre-routed enquiry; staff task assignment uses `tasks.assign` and centre scope. | No external communications provider; verify staff assignment in browser. | Pending |
-| W022 | Frequently asked questions | `/faq` | Partial; FAQ search/topic filters, safe request wording, and common-question links now target their matching answer headings; SSR regression test verifies link/target pairs. | Public content review and browser keyboard/responsive checks. | Pending |
+| W022 | Frequently asked questions | `/faq` | Partial; Chromium searched booking guidance, verified safe acknowledgement language, keyboard-activated a matching answer shortcut, and tested topic/no-results behavior at 1280/768/390px. | Public content review, remaining controls, comprehensive accessibility and visual comparison. | Pending |
 | W023 | Health education / blog | `/health-guides` | Restricted; limited educational content marked pending clinical review and noindex. | Clinical sign-off before public discoverability. | Pending |
 | W024 | Health article detail | `/health-guides/[slug]` | Restricted; finite allow-list; unknown slug 404; noindex. | Clinical review and approval of each article. | Pending |
 | W025 | Promotions & offers | `/offers` | Restricted; displays only published catalogue packages; no unapproved promotion claim. | Approved pricing, promotions and catalogue publication. | Pending |
 | W026 | Privacy, terms, disclosures & accessibility | `/legal/[page]` | Restricted; draft summaries; local cookie preference control does not activate tracking providers. | Legal issuer approval, final notices and consent policy/provider decision. | Pending |
 
 ## Evidence from this checkpoint
+
+## Homepage, About, Home Collection and FAQ browser evidence — 3 December 2026
+
+- Push run [47060858101](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47060858101) passed **18/18 Chromium tests** on commit `ed12c8b5de6280183f3d18df48f89b7eb5319eb0`. The full suite passed **1,035/1,035**; lint, TypeScript, production build, migration rehearsal, inventory reconciliation and full-history secret scan passed. The dependency audit job failed on newly reported high/critical findings for production `minimatch` and development `cross-spawn`; this is a release blocker and is not hidden by the successful test/build jobs.
+- W001/W002: Chromium used homepage search by keyboard, opened the published synthetic test results, navigated to About, checked role and authorization disclosure text, followed Contact, and checked 1280/768/390px overflow.
+- W011: Chromium checked non-confirmation wording, searched a synthetic service area, opened a centre-prefilled home-collection request and confirmed it remained a request, not an availability or slot confirmation, at 1280/768/390px.
+- W022: Chromium searched booking guidance, verified safe enquiry wording, keyboard-activated a common-question shortcut, filtered a topic and checked the no-results message at 1280/768/390px.
+- No application defect was confirmed. The initial failed CI runs exposed test-locator/readiness assumptions; those were corrected before the passing browser run. These are scoped functional paths, not complete screen acceptance. Approved visual references remain unavailable; comprehensive accessibility and Owner/QA acceptance are pending. No technical-completion or manual-acceptance field was promoted.
 
 ## Catalogue and centre discovery browser evidence — 28 November 2026
 
