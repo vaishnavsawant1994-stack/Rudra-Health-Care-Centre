@@ -47,7 +47,7 @@ test("home collection area information and FAQ controls preserve safe request wo
     expect(homeCollectionResponse?.status(), `home collection route at ${viewport.name}`).toBe(200);
     await expect(page.getByRole("heading", { level: 1, name: "Diagnostic care, arranged around your day" })).toBeVisible();
     await expect(page.getByRole("main").getByText(/Coverage, service eligibility, staffing and timing are checked before anything is confirmed/).first()).toBeVisible();
-    await expect(page.getByText("This page does not confirm availability.", { exact: true })).toBeVisible();
+    await expect(page.locator(".ref-home-copy small:visible", { hasText: "This page does not confirm availability." })).toBeVisible();
     await page.getByRole("link", { name: "Search service areas" }).click();
     await expect(page).toHaveURL(/\/service-areas$/);
     await expect(page.getByRole("heading", { level: 1, name: "Diagnostic care, arranged around your day" })).toHaveCount(0);
