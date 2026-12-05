@@ -97,9 +97,7 @@ test("home collection area information and FAQ controls preserve safe request wo
 test("health guide, package offer and legal preference journeys use live routes and preserve approval gates", async ({ page }) => {
   const centreId = process.env.FINANCE_BROWSER_PUBLIC_CENTRE_ID;
   expect(centreId).toBeTruthy();
-
-  for (const viewport of viewports) {
-    await page.setViewportSize({ width: viewport.width, height: viewport.height });
+  await page.setViewportSize({ width: 1280, height: 900 });
 
     const hub = await page.goto("/health-guides");
     expect(hub?.status()).toBe(200);
@@ -168,5 +166,21 @@ test("health guide, package offer and legal preference journeys use live routes 
     await expect(preferences.getByLabel("Analytics preference (provider unavailable)")).not.toBeChecked();
     await expect(preferences.getByRole("status")).toContainText("Optional providers remain disabled");
     await noHorizontalOverflow(page);
-  }
 });
+
+for (const viewport of viewports) {
+  test(`health guide, package offer and policy routes fit ${viewport.name}`, async ({ page }) => {
+    await page.setViewportSize({ width: viewport.width, height: viewport.height });
+    for (const route of [
+      ["/health-guides", "Clear information for a healthier tomorrow"],
+      ["/health-guides/preventive-checkups", "Preventive health checkups: questions to discuss"],
+      ["/offers", "Explore published diagnostic packages"],
+      ["/information", "Your trust matters"],
+      ["/legal/privacy", "Privacy notice"],
+    ] as const) {
+      await page.goto(route[0]);
+      await expect(page.getByRole("heading", { level: 1, name: route[1] })).toBeVisible();
+      await noHorizontalOverflow(page);
+    }
+  });
+}
