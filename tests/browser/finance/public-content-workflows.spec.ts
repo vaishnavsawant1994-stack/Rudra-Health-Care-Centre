@@ -106,6 +106,7 @@ test("health guide, package offer and legal preference journeys use live routes 
     await expect(page.getByRole("heading", { level: 1, name: "Clear information for a healthier tomorrow" })).toBeVisible();
     await expect(page.getByRole("status")).toContainText("Clinical review pending");
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
+    await noHorizontalOverflow(page);
     const guideLink = page.getByRole("link", { name: /Preventive care and screening.*Read the guide/ });
     await expect(guideLink).toHaveAttribute("href", "/health-guides/preventive-checkups");
     await guideLink.focus();
@@ -120,6 +121,7 @@ test("health guide, package offer and legal preference journeys use live routes 
     await expect(page.getByRole("link", { name: "Published tests" })).toHaveAttribute("href", "/tests");
     await expect(page.getByRole("link", { name: "Find a centre" })).toHaveAttribute("href", "/centres");
     await expect(page.locator(".rc-article-page article").getByRole("link", { name: "Contact Rudra" })).toHaveAttribute("href", "/contact");
+    await noHorizontalOverflow(page);
     const unknownArticle = await page.goto("/health-guides/unknown-synthetic-guide");
     expect(unknownArticle?.status()).toBe(404);
 
@@ -132,6 +134,7 @@ test("health guide, package offer and legal preference journeys use live routes 
     await expect(packageCard).toBeVisible();
     await expect(packageCard).toContainText("325.00");
     await expect(packageCard.getByRole("link", { name: "Request this service" })).toHaveAttribute("href", new RegExp(`/book\\?centreId=${centreId}.*catalogueItemId=`));
+    await noHorizontalOverflow(page);
 
     const policyIndex = await page.goto("/information");
     expect(policyIndex?.status()).toBe(200);
@@ -139,11 +142,13 @@ test("health guide, package offer and legal preference journeys use live routes 
     await expect(page.getByText(/Draft information/)).toBeVisible();
     await expect(page.getByRole("navigation", { name: "Policy topics" }).getByRole("link", { name: /Privacy notice/ })).toHaveAttribute("href", "#policy-privacy");
     await expect(page.getByRole("link", { name: "Privacy notice" })).toHaveAttribute("href", "/legal/privacy");
+    await noHorizontalOverflow(page);
 
     const privacy = await page.goto("/legal/privacy");
     expect(privacy?.status()).toBe(200);
     await expect(page.getByRole("heading", { level: 1, name: "Privacy notice" })).toBeVisible();
     await expect(page.getByText(/not a final legal notice or binding policy/)).toBeVisible();
+    await noHorizontalOverflow(page);
     const cookieSettings = page.getByText("Cookie preferences", { exact: true });
     await cookieSettings.focus();
     await page.keyboard.press("Enter");
