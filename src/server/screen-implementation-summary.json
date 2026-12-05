@@ -11,8 +11,8 @@
   },
   "functionalVerification": {
     "pathVerified": 58,
-    "routeRendered": 9,
-    "restrictionVerified": 3,
+    "routeRendered": 5,
+    "restrictionVerified": 7,
     "notAssessed": 108,
     "evidenceFile": "docs/SCREEN_FUNCTIONAL_EVIDENCE.json",
     "screens": [
@@ -372,65 +372,65 @@
       {
         "id": "W001",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47060858101",
-        "evidenceRecordCommit": "ed12c8b5de6280183f3d18df48f89b7eb5319eb0",
-        "evidence": "On commit ed12c8b, Chromium searched the published synthetic catalogue from the homepage by keyboard, opened the results, followed About navigation and verified the role/disclosure and contact link at desktop, tablet and mobile sizes; no horizontal overflow occurred.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "On commit ed12c8b, Chromium searched the published synthetic catalogue from the homepage by keyboard, opened the results, followed About navigation and verified the role/disclosure and contact link at desktop, tablet and mobile sizes; no horizontal overflow occurred. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "Scoped route and interaction path only. Full control coverage, comprehensive accessibility, approved-reference visual parity and Owner/QA review remain pending."
       },
       {
         "id": "W002",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47060858101",
-        "evidenceRecordCommit": "ed12c8b5de6280183f3d18df48f89b7eb5319eb0",
-        "evidence": "On commit ed12c8b, Chromium navigated from the homepage and verified the About page role description, centre-reviewed next steps, authorization disclosure and Contact Rudra link at desktop, tablet and mobile sizes; no horizontal overflow occurred.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "On commit ed12c8b, Chromium navigated from the homepage and verified the About page role description, centre-reviewed next steps, authorization disclosure and Contact Rudra link at desktop, tablet and mobile sizes; no horizontal overflow occurred. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "Scoped route and interaction path only. Full control coverage, Owner/legal approval of claims, comprehensive accessibility, approved-reference visual parity and Owner/QA review remain pending."
       },
       {
         "id": "W003",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/46126225461",
-        "evidenceRecordCommit": "1c2e621a2b164959c0765df321985b26f21f6323",
-        "evidence": "On commit 1c2e621, Chromium searched published tests by keyboard, checked synthetic published catalogue/version data in PostgreSQL, exercised no-results and injected-503/retry states, followed the test detail booking link with exact centre/item/version preselected, and verified no horizontal overflow at 1280/768/390px.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "On commit 1c2e621, Chromium searched published tests by keyboard, checked synthetic published catalogue/version data in PostgreSQL, exercised no-results and injected-503/retry states, followed the test detail booking link with exact centre/item/version preselected, and verified no horizontal overflow at 1280/768/390px. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "Scoped functional path only; no live booking was submitted. Full control coverage, comprehensive accessibility, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
         "id": "W004",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/46126225461",
-        "evidenceRecordCommit": "1c2e621a2b164959c0765df321985b26f21f6323",
-        "evidence": "On commit 1c2e621, Chromium displayed the published synthetic test detail, price, specimen and preparation text, then carried its centre, item and version into the booking request at desktop/tablet/mobile sizes.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "On commit 1c2e621, Chromium displayed the published synthetic test detail, price, specimen and preparation text, then carried its centre, item and version into the booking request at desktop/tablet/mobile sizes. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "No booking submission occurred. Full content approval, all control coverage, comprehensive accessibility, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
         "id": "W005",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/46126225461",
-        "evidenceRecordCommit": "1c2e621a2b164959c0765df321985b26f21f6323",
-        "evidence": "On commit 1c2e621, Chromium searched the actual /packages catalogue for a published synthetic package, verified its centre-specific price, added it to the comparison panel, and exercised the linked centre package filter. Earlier evidence for the three-package comparison limit is retained.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "On commit 1c2e621, Chromium searched the actual /packages catalogue for a published synthetic package, verified its centre-specific price, added it to the comparison panel, and exercised the linked centre package filter. Earlier evidence for the three-package comparison limit is retained. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "No purchase or booking was made. Package catalogue approval, full control coverage, comprehensive accessibility, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
         "id": "W006",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/46126225461",
-        "evidenceRecordCommit": "1c2e621a2b164959c0765df321985b26f21f6323",
-        "evidence": "On commit 1c2e621, Chromium opened the published synthetic package detail, verified its included test and centre-specific price, and followed the request link with exact centre/package selection at desktop/tablet/mobile sizes.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "On commit 1c2e621, Chromium opened the published synthetic package detail, verified its included test and centre-specific price, and followed the request link with exact centre/package selection at desktop/tablet/mobile sizes. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "No booking submission occurred. Package approval, full controls, comprehensive accessibility, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
         "id": "W007",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-        "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-        "evidence": "Chromium submitted synthetic booking selections to the review step; selected catalogue version and collection preference survived.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47500949323",
+        "evidenceRecordCommit": "6da3948498db456790071b9178afddb8acf54fb8",
+        "evidence": "Chromium submitted synthetic booking selections to the review step; selected catalogue version and collection preference survived. On commit 6da3948, a fresh production-mode Chromium check selected a synthetic published service, completed the booking form, keyboard-opened /book/review, verified retained contact details and non-confirmation/payment-unavailable wording at 1920, 1366, 1280, 768, 390 and 320px; no horizontal overflow occurred.",
         "limitations": "Scoped public browser path only. Full control coverage, accessibility audit, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
         "id": "W008",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-        "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-        "evidence": "Chromium displayed the submitted enquiry selections and fee choice while stating it was not a confirmed booking.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47500949323",
+        "evidenceRecordCommit": "6da3948498db456790071b9178afddb8acf54fb8",
+        "evidence": "Chromium displayed the submitted enquiry selections and fee choice while stating it was not a confirmed booking. On commit 6da3948, a fresh production-mode Chromium check selected a synthetic published service, completed the booking form, keyboard-opened /book/review, verified retained contact details and non-confirmation/payment-unavailable wording at 1920, 1366, 1280, 768, 390 and 320px; no horizontal overflow occurred.",
         "limitations": "Scoped public browser path only. Full control coverage, accessibility audit, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
@@ -444,105 +444,105 @@
       {
         "id": "W010",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-        "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-        "evidence": "Chromium received HTTP 202 and displayed a privacy-safe enquiry acknowledgement without appointment, slot or payment confirmation.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537659371",
+        "evidenceRecordCommit": "69fa3505bbc8685140c75aac207c72ad89b32256",
+        "evidence": "Chromium received HTTP 202 and displayed a privacy-safe enquiry acknowledgement without appointment, slot or payment confirmation. On commit 69fa350, valid and malformed receipt references were checked at six viewports; only the opaque valid reference rendered, the receipt route remained noindex/no-referrer, and no API lookup occurred.",
         "limitations": "Scoped public browser path only. Full control coverage, accessibility audit, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
         "id": "W011",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47060858101",
-        "evidenceRecordCommit": "ed12c8b5de6280183f3d18df48f89b7eb5319eb0",
-        "evidence": "On commit ed12c8b, Chromium checked the non-confirmation/serviceability wording, searched a synthetic published service area, opened the centre's prefilled home-collection request and verified the request remained unconfirmed at desktop, tablet and mobile sizes; no horizontal overflow occurred.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "On commit ed12c8b, Chromium checked the non-confirmation/serviceability wording, searched a synthetic published service area, opened the centre's prefilled home-collection request and verified the request remained unconfirmed at desktop, tablet and mobile sizes; no horizontal overflow occurred. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "Scoped synthetic path only. No geographic serviceability decision, capacity or confirmed visit exists. Full keyboard/accessibility, approved-reference visual parity and Owner/QA review remain pending."
       },
       {
         "id": "W012",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/46126225461",
-        "evidenceRecordCommit": "1c2e621a2b164959c0765df321985b26f21f6323",
-        "evidence": "On commit 1c2e621, Chromium handled a synthetic directory 503 and retry, searched to a no-results state and back to the published synthetic centre, checked its published-address directions link, and verified responsive layout at 1280/768/390px.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "On commit 1c2e621, Chromium handled a synthetic directory 503 and retry, searched to a no-results state and back to the published synthetic centre, checked its published-address directions link, and verified responsive layout at 1280/768/390px. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "Synthetic public centre only. Comprehensive keyboard/screen-reader assessment, approved-reference visual comparison and Owner/QA approval remain pending."
       },
       {
         "id": "W013",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/46126225461",
-        "evidenceRecordCommit": "1c2e621a2b164959c0765df321985b26f21f6323",
-        "evidence": "On commit 1c2e621, Chromium loaded the synthetic centre profile and service area, injected a service-query failure and retried, filtered published packages and verified price, pagination state, included-test detail and exact centre/package booking prefill at 1280/768/390px.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "On commit 1c2e621, Chromium loaded the synthetic centre profile and service area, injected a service-query failure and retried, filtered published packages and verified price, pagination state, included-test detail and exact centre/package booking prefill at 1280/768/390px. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "Service-area text is informational and does not establish capacity or availability. No booking was submitted. Comprehensive accessibility, approved-reference visual comparison and Owner/QA approval remain pending."
       },
       {
         "id": "W014",
-        "status": "BROWSER_ROUTE_RENDERED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-        "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-        "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-        "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+        "status": "RESTRICTION_VERIFIED",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537659371",
+        "evidenceRecordCommit": "69fa3505bbc8685140c75aac207c72ad89b32256",
+        "evidence": "At six viewport widths, /track redirected to /track-booking, where the reference input/action remained disabled, the page clearly said tracking is not connected, and no booking/patient/report API lookup occurred.",
+        "limitations": "Correctly restricted pending approved patient identity and tracking data contracts. Full accessibility, approved-reference visual comparison and Owner/QA review remain pending."
       },
       {
         "id": "W015",
-        "status": "BROWSER_ROUTE_RENDERED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-        "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-        "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-        "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+        "status": "RESTRICTION_VERIFIED",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537659371",
+        "evidenceRecordCommit": "69fa3505bbc8685140c75aac207c72ad89b32256",
+        "evidence": "At six viewport widths, the mapped /report-access page kept reference and identity inputs/actions disabled, stated that no record lookup occurs, and made no API lookup.",
+        "limitations": "Correctly restricted pending approved identity proofing, consent, report-release and scanning controls. Full accessibility, approved-reference visual comparison and Owner/QA review remain pending."
       },
       {
         "id": "W016",
-        "status": "BROWSER_ROUTE_RENDERED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-        "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-        "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-        "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+        "status": "RESTRICTION_VERIFIED",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537659371",
+        "evidenceRecordCommit": "69fa3505bbc8685140c75aac207c72ad89b32256",
+        "evidence": "At six viewport widths, /register showed patient registration unavailable, kept inputs/actions disabled and instructed users not to enter personal or medical data; no API lookup occurred.",
+        "limitations": "Correctly restricted pending approved identity proofing, consent, duplicate-resolution and account-security policies. Full accessibility, approved-reference visual comparison and Owner/QA review remain pending."
       },
       {
         "id": "W017",
-        "status": "BROWSER_ROUTE_RENDERED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-        "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-        "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-        "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+        "status": "RESTRICTION_VERIFIED",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537659371",
+        "evidenceRecordCommit": "69fa3505bbc8685140c75aac207c72ad89b32256",
+        "evidence": "At six viewport widths, /login showed patient sign-in unavailable, kept inputs/actions disabled and instructed users not to enter personal or medical data; no API lookup occurred.",
+        "limitations": "Correctly restricted pending approved patient authentication, MFA, session and recovery policy. Staff sign-in remains a separate protected workflow. Full accessibility, approved-reference visual comparison and Owner/QA review remain pending."
       },
       {
         "id": "W018",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/46113593027",
-        "evidenceRecordCommit": "ff1cf58cbfe3eb9a1b2bea61d9cce3d842ba1242",
-        "evidence": "Earlier synthetic corporate enquiry reached staff review. On this commit, Chromium exercised the /corporate enquiry form at desktop/tablet/mobile widths: both contact methods missing was rejected before POST with an announced error and focus; phone-only and email-only submissions each persisted through the real API as PENDING_REVIEW, centre-scoped, without a lead link or outbound message, and showed the safe acknowledgement. PostgreSQL confirmed encrypted contact data and a SUBMITTED event.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "Earlier synthetic corporate enquiry reached staff review. On this commit, Chromium exercised the /corporate enquiry form at desktop/tablet/mobile widths: both contact methods missing was rejected before POST with an announced error and focus; phone-only and email-only submissions each persisted through the real API as PENDING_REVIEW, centre-scoped, without a lead link or outbound message, and showed the safe acknowledgement. PostgreSQL confirmed encrypted contact data and a SUBMITTED event. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "Scoped enquiry-form path only. Remaining page controls, full accessibility audit, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
         "id": "W019",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/46113593027",
-        "evidenceRecordCommit": "ff1cf58cbfe3eb9a1b2bea61d9cce3d842ba1242",
-        "evidence": "Earlier synthetic doctor enquiry reached staff review. On this commit, Chromium exercised the /doctors enquiry form at desktop/tablet/mobile widths: both contact methods missing was rejected before POST with an announced error and focus; phone-only and email-only submissions each persisted through the real API as PENDING_REVIEW, centre-scoped, without a lead link or outbound message, and showed the safe acknowledgement. PostgreSQL confirmed encrypted contact data and a SUBMITTED event.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "Earlier synthetic doctor enquiry reached staff review. On this commit, Chromium exercised the /doctors enquiry form at desktop/tablet/mobile widths: both contact methods missing was rejected before POST with an announced error and focus; phone-only and email-only submissions each persisted through the real API as PENDING_REVIEW, centre-scoped, without a lead link or outbound message, and showed the safe acknowledgement. PostgreSQL confirmed encrypted contact data and a SUBMITTED event. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "Scoped enquiry-form path only. Remaining page controls, full accessibility audit, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
         "id": "W020",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/46113593027",
-        "evidenceRecordCommit": "ff1cf58cbfe3eb9a1b2bea61d9cce3d842ba1242",
-        "evidence": "Earlier synthetic partner enquiry reached staff review. On this commit, Chromium exercised the /partners enquiry form at desktop/tablet/mobile widths: both contact methods missing was rejected before POST with an announced error and focus; phone-only and email-only submissions each persisted through the real API as PENDING_REVIEW, centre-scoped, without a lead link or outbound message, and showed the safe acknowledgement. PostgreSQL confirmed encrypted contact data and a SUBMITTED event.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "Earlier synthetic partner enquiry reached staff review. On this commit, Chromium exercised the /partners enquiry form at desktop/tablet/mobile widths: both contact methods missing was rejected before POST with an announced error and focus; phone-only and email-only submissions each persisted through the real API as PENDING_REVIEW, centre-scoped, without a lead link or outbound message, and showed the safe acknowledgement. PostgreSQL confirmed encrypted contact data and a SUBMITTED event. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "Scoped enquiry-form path only. Remaining page controls, full accessibility audit, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
         "id": "W021",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/46113593027",
-        "evidenceRecordCommit": "ff1cf58cbfe3eb9a1b2bea61d9cce3d842ba1242",
-        "evidence": "Earlier synthetic centre-routed contact enquiry reached staff review. On this commit, Chromium exercised the /contact enquiry form at desktop/tablet/mobile widths: both contact methods missing was rejected before POST with an announced error and focus; phone-only and email-only submissions each persisted through the real API as PENDING_REVIEW, centre-scoped, without a lead link or outbound message, and showed the safe acknowledgement. PostgreSQL confirmed encrypted contact data and a SUBMITTED event.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "Earlier synthetic centre-routed contact enquiry reached staff review. On this commit, Chromium exercised the /contact enquiry form at desktop/tablet/mobile widths: both contact methods missing was rejected before POST with an announced error and focus; phone-only and email-only submissions each persisted through the real API as PENDING_REVIEW, centre-scoped, without a lead link or outbound message, and showed the safe acknowledgement. PostgreSQL confirmed encrypted contact data and a SUBMITTED event. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "Scoped enquiry-form path only. Remaining page controls, full accessibility audit, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
         "id": "W022",
         "status": "FUNCTIONAL_PATH_VERIFIED",
-        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47060858101",
-        "evidenceRecordCommit": "ed12c8b5de6280183f3d18df48f89b7eb5319eb0",
-        "evidence": "On commit ed12c8b, Chromium searched booking/appointment guidance, verified the safe enquiry wording, used keyboard focus and Enter to navigate to the matching answer, tested topic filtering and the no-results state at desktop, tablet and mobile sizes; no horizontal overflow occurred.",
+        "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+        "evidenceRecordCommit": "ef9852843ac9682045fbe2d2424edadc38ac7655",
+        "evidence": "On commit ed12c8b, Chromium searched booking/appointment guidance, verified the safe enquiry wording, used keyboard focus and Enter to navigate to the matching answer, tested topic filtering and the no-results state at desktop, tablet and mobile sizes; no horizontal overflow occurred. A fresh production-mode Chromium CI run at commit ef98528 (run 47498593756) also checked the applicable public interactions/layout at 1920, 1366, 1280, 768, 390 and 320px; horizontal overflow assertions passed.",
         "limitations": "Scoped public browser path only. Full control coverage, accessibility audit, approved-reference visual parity and Owner/QA approval remain pending."
       },
       {
@@ -602,7 +602,7 @@
   },
   "evidenceSource": {
     "generator": "scripts/reconcile-screen-inventory.mjs",
-    "sourceRevision": "3fdde545ee25842379260d2f4fb1f185c22623fb",
+    "sourceRevision": "58dffd26cb328f4400c9889fc3ffa4476fe8ee70",
     "matrixSha256": "9e5afe7e40372e1c4f98fa4483b0e340fed5efbdfadba0ecfc431fdb9bc3cb3e"
   }
 }

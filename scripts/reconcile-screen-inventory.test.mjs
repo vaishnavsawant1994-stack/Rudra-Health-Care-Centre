@@ -92,8 +92,8 @@ describe("178-screen inventory reconciliation", () => {
     expect(readiness.implementation.fullyImplemented).toBe(0);
     expect(readiness.acceptance).toEqual({ manuallyAccepted: 0, pendingManual: 178 });
     expect(readiness.functionalVerification.pathVerified).toBe(58);
-    expect(readiness.functionalVerification.routeRendered).toBe(9);
-    expect(readiness.functionalVerification.restrictionVerified).toBe(3);
+    expect(readiness.functionalVerification.routeRendered).toBe(5);
+    expect(readiness.functionalVerification.restrictionVerified).toBe(7);
     expect(readiness.functionalVerification.notAssessed).toBe(108);
     expect(readiness.functionalVerification.pathVerified + readiness.functionalVerification.routeRendered + readiness.functionalVerification.restrictionVerified + readiness.functionalVerification.notAssessed).toBe(178);
     expect(readiness.functionalVerification.screens.some((screen) => screen.id === "W003" && screen.status === "FUNCTIONAL_PATH_VERIFIED")).toBe(true);

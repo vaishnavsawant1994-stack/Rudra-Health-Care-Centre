@@ -119,7 +119,7 @@ test("health guide, package offer and legal preference journeys use live routes 
     await expect(page.getByRole("link", { name: /WHO: Cancer screening and early detection/ })).toHaveAttribute("href", /^https:\/\/www\.who\.int\//);
     await expect(page.getByRole("link", { name: "Published tests" })).toHaveAttribute("href", "/tests");
     await expect(page.getByRole("link", { name: "Find a centre" })).toHaveAttribute("href", "/centres");
-    await expect(page.getByRole("link", { name: "Contact Rudra" })).toHaveAttribute("href", "/contact");
+    await expect(page.locator(".rc-article-page article").getByRole("link", { name: "Contact Rudra" })).toHaveAttribute("href", "/contact");
     const unknownArticle = await page.goto("/health-guides/unknown-synthetic-guide");
     expect(unknownArticle?.status()).toBe(404);
 
