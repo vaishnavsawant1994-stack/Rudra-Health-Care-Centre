@@ -145,7 +145,7 @@ test("health guide, package offer and legal preference journeys use live routes 
     await expect(page.getByRole("heading", { level: 1, name: "Your trust matters" })).toBeVisible();
     await expect(page.getByText(/Draft information/)).toBeVisible();
     await expect(page.getByRole("navigation", { name: "Policy topics" }).getByRole("link", { name: /Privacy notice/ })).toHaveAttribute("href", "#policy-privacy");
-    await expect(page.getByRole("link", { name: "Privacy notice" })).toHaveAttribute("href", "/legal/privacy");
+    await expect(page.getByRole("navigation", { name: "Legal" }).getByRole("link", { name: "Privacy policy (draft)" })).toHaveAttribute("href", "/legal/privacy");
     await noHorizontalOverflow(page);
 
     const privacy = await page.goto("/legal/privacy");
