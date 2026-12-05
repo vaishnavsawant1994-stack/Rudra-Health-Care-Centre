@@ -431,9 +431,9 @@
     {
       "id": "W010",
       "status": "FUNCTIONAL_PATH_VERIFIED",
-      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-      "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-      "evidence": "Chromium received HTTP 202 and displayed a privacy-safe enquiry acknowledgement without appointment, slot or payment confirmation.",
+      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537659371",
+      "evidenceRecordCommit": "69fa3505bbc8685140c75aac207c72ad89b32256",
+      "evidence": "Chromium received HTTP 202 and displayed a privacy-safe enquiry acknowledgement without appointment, slot or payment confirmation. On commit 69fa350, valid and malformed receipt references were checked at six viewports; only the opaque valid reference rendered, the receipt route remained noindex/no-referrer, and no API lookup occurred.",
       "limitations": "Scoped public browser path only. Full control coverage, accessibility audit, approved-reference visual parity and Owner/QA approval remain pending."
     },
     {
@@ -462,35 +462,35 @@
     },
     {
       "id": "W014",
-      "status": "BROWSER_ROUTE_RENDERED",
-      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-      "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-      "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-      "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+      "status": "RESTRICTION_VERIFIED",
+      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537659371",
+      "evidenceRecordCommit": "69fa3505bbc8685140c75aac207c72ad89b32256",
+      "evidence": "At six viewport widths, /track redirected to /track-booking, where the reference input/action remained disabled, the page clearly said tracking is not connected, and no booking/patient/report API lookup occurred.",
+      "limitations": "Correctly restricted pending approved patient identity and tracking data contracts. Full accessibility, approved-reference visual comparison and Owner/QA review remain pending."
     },
     {
       "id": "W015",
-      "status": "BROWSER_ROUTE_RENDERED",
-      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-      "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-      "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-      "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+      "status": "RESTRICTION_VERIFIED",
+      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537659371",
+      "evidenceRecordCommit": "69fa3505bbc8685140c75aac207c72ad89b32256",
+      "evidence": "At six viewport widths, the mapped /report-access page kept reference and identity inputs/actions disabled, stated that no record lookup occurs, and made no API lookup.",
+      "limitations": "Correctly restricted pending approved identity proofing, consent, report-release and scanning controls. Full accessibility, approved-reference visual comparison and Owner/QA review remain pending."
     },
     {
       "id": "W016",
-      "status": "BROWSER_ROUTE_RENDERED",
-      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-      "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-      "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-      "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+      "status": "RESTRICTION_VERIFIED",
+      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537659371",
+      "evidenceRecordCommit": "69fa3505bbc8685140c75aac207c72ad89b32256",
+      "evidence": "At six viewport widths, /register showed patient registration unavailable, kept inputs/actions disabled and instructed users not to enter personal or medical data; no API lookup occurred.",
+      "limitations": "Correctly restricted pending approved identity proofing, consent, duplicate-resolution and account-security policies. Full accessibility, approved-reference visual comparison and Owner/QA review remain pending."
     },
     {
       "id": "W017",
-      "status": "BROWSER_ROUTE_RENDERED",
-      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-      "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-      "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-      "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+      "status": "RESTRICTION_VERIFIED",
+      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537659371",
+      "evidenceRecordCommit": "69fa3505bbc8685140c75aac207c72ad89b32256",
+      "evidence": "At six viewport widths, /login showed patient sign-in unavailable, kept inputs/actions disabled and instructed users not to enter personal or medical data; no API lookup occurred.",
+      "limitations": "Correctly restricted pending approved patient authentication, MFA, session and recovery policy. Staff sign-in remains a separate protected workflow. Full accessibility, approved-reference visual comparison and Owner/QA review remain pending."
     },
     {
       "id": "W018",

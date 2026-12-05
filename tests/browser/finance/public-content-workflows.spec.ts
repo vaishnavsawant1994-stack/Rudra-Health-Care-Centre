@@ -93,3 +93,71 @@ test("home collection area information and FAQ controls preserve safe request wo
     await noHorizontalOverflow(page);
   }
 });
+
+test("health guide, package offer and legal preference journeys use live routes and preserve approval gates", async ({ page }) => {
+  const centreId = process.env.FINANCE_BROWSER_PUBLIC_CENTRE_ID;
+  expect(centreId).toBeTruthy();
+
+  for (const viewport of viewports) {
+    await page.setViewportSize({ width: viewport.width, height: viewport.height });
+
+    const hub = await page.goto("/health-guides");
+    expect(hub?.status()).toBe(200);
+    await expect(page.getByRole("heading", { level: 1, name: "Clear information for a healthier tomorrow" })).toBeVisible();
+    await expect(page.getByRole("status")).toContainText("Clinical review pending");
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
+    const guideLink = page.getByRole("link", { name: /Preventive care and screening.*Read the guide/ });
+    await expect(guideLink).toHaveAttribute("href", "/health-guides/preventive-checkups");
+    await guideLink.focus();
+    await page.keyboard.press("Enter");
+    await expect(page).toHaveURL(/\/health-guides\/preventive-checkups$/);
+
+    const article = await page.goto("/health-guides/preventive-checkups");
+    expect(article?.status()).toBe(200);
+    await expect(page.getByRole("heading", { level: 1, name: "Preventive health checkups: questions to discuss" })).toBeVisible();
+    await expect(page.getByText(/Clinical review pending/)).toBeVisible();
+    await expect(page.getByRole("link", { name: /WHO: Cancer screening and early detection/ })).toHaveAttribute("href", /^https:\/\/www\.who\.int\//);
+    await expect(page.getByRole("link", { name: "Published tests" })).toHaveAttribute("href", "/tests");
+    await expect(page.getByRole("link", { name: "Find a centre" })).toHaveAttribute("href", "/centres");
+    await expect(page.getByRole("link", { name: "Contact Rudra" })).toHaveAttribute("href", "/contact");
+    const unknownArticle = await page.goto("/health-guides/unknown-synthetic-guide");
+    expect(unknownArticle?.status()).toBe(404);
+
+    const offers = await page.goto(`/offers?centreId=${centreId}`);
+    expect(offers?.status()).toBe(200);
+    await expect(page.getByRole("heading", { level: 1, name: "Explore published diagnostic packages" })).toBeVisible();
+    await expect(page.getByText(/does not create promotional discounts or guarantee availability/)).toBeVisible();
+    await expect(page.getByText(/A listing is not a booking confirmation or offer redemption/)).toBeVisible();
+    const packageCard = page.locator(".ref-directory-card").filter({ hasText: "Synthetic public package browser item" });
+    await expect(packageCard).toBeVisible();
+    await expect(packageCard).toContainText("325.00");
+    await expect(packageCard.getByRole("link", { name: "Request this service" })).toHaveAttribute("href", new RegExp(`/book\\?centreId=${centreId}.*catalogueItemId=`));
+
+    const policyIndex = await page.goto("/information");
+    expect(policyIndex?.status()).toBe(200);
+    await expect(page.getByRole("heading", { level: 1, name: "Your trust matters" })).toBeVisible();
+    await expect(page.getByText(/Draft information/)).toBeVisible();
+    await expect(page.getByRole("navigation", { name: "Policy topics" }).getByRole("link", { name: /Privacy notice/ })).toHaveAttribute("href", "#policy-privacy");
+    await expect(page.getByRole("link", { name: "Privacy notice" })).toHaveAttribute("href", "/legal/privacy");
+
+    const privacy = await page.goto("/legal/privacy");
+    expect(privacy?.status()).toBe(200);
+    await expect(page.getByRole("heading", { level: 1, name: "Privacy notice" })).toBeVisible();
+    await expect(page.getByText(/not a final legal notice or binding policy/)).toBeVisible();
+    const cookieSettings = page.getByText("Cookie preferences", { exact: true });
+    await cookieSettings.focus();
+    await page.keyboard.press("Enter");
+    const preferences = page.locator(".public-cookie-preferences");
+    await expect(preferences.getByLabel("Analytics preference (provider unavailable)")).toBeVisible();
+    await expect(preferences.getByLabel("Marketing preference (provider unavailable)")).toBeVisible();
+    await preferences.getByLabel("Analytics preference (provider unavailable)").check();
+    await preferences.getByRole("button", { name: "Save preferences on this device" }).focus();
+    await page.keyboard.press("Enter");
+    await expect(preferences.getByRole("status")).toContainText("Optional providers remain disabled");
+    expect(await page.evaluate(() => localStorage.getItem("rudra.public-cookie-preferences.v1"))).toBe('{"version":1,"analytics":true,"marketing":false}');
+    await preferences.getByRole("button", { name: "Use necessary only" }).click();
+    await expect(preferences.getByLabel("Analytics preference (provider unavailable)")).not.toBeChecked();
+    await expect(preferences.getByRole("status")).toContainText("Optional providers remain disabled");
+    await noHorizontalOverflow(page);
+  }
+});

@@ -9,7 +9,7 @@ describe("public health guides route", () => {
     const markup = renderToStaticMarkup(createElement(HealthGuidesPage));
     expect(markup).toContain("Clear information for a healthier tomorrow");
     expect(markup).toContain("does not diagnose");
-    expect(markup).toContain("/health-info/preventive-checkups");
+    expect(markup).toContain("/health-guides/preventive-checkups");
     expect(markup).toContain("Clinical review pending");
     expect(metadata.robots).toEqual({ index: false, follow: false });
   });

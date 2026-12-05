@@ -6,6 +6,10 @@
 
 ## Latest completed checkpoint
 
+- Newer checkpoint: commit `69fa3505bbc8685140c75aac207c72ad89b32256`; push run [47537659371](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537659371) and PR run [47537663294](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537663294) passed all four jobs.
+- Full suite passed 1,039/1,039 across 261 files; Playwright passed 23/23. Lint, typecheck, build, inventory, migration rehearsal, dependency audits and full-history secret scan passed.
+- W010 valid/malformed receipts and W014-W017 restricted states were checked at all six viewports. No protected patient API was called; restricted pages remained disabled.
+
 - Commit `6da3948498db456790071b9178afddb8acf54fb8`; push run [47500949323](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47500949323) and PR run [47500944433](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47500944433) passed all four jobs.
 - Full suite: 1,039/1,039 tests across 261 files. Playwright: 22/22. Lint, typecheck, production build, inventory, disposable migration rehearsal, dependency audits and full-history secret scan passed.
 - W007/W008 selection and review behavior is checked through the actual UI at 1920, 1366, 1280, 768, 390 and 320px. The test confirms keyboard navigation, retained form data, accurate non-confirmation/payment-unavailable language and no horizontal overflow.
