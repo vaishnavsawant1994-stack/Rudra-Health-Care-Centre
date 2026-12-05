@@ -125,7 +125,9 @@ test("health guide, package offer and legal preference journeys use live routes 
     const unknownArticle = await page.goto("/health-guides/unknown-synthetic-guide");
     expect([200, 404], "Cache Components can stream the not-found UI after starting a 200 response").toContain(unknownArticle?.status());
     await expect(page.getByRole("heading", { level: 1, name: "Preventive health checkups: questions to discuss" })).toHaveCount(0);
-    await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
+    const unknownRouteRobots = await page.locator('meta[name="robots"]').evaluateAll((elements) => elements.map((element) => element.getAttribute("content") ?? ""));
+    expect(unknownRouteRobots.length).toBeGreaterThan(0);
+    expect(unknownRouteRobots.every((content) => content.includes("noindex"))).toBe(true);
 
     const offers = await page.goto(`/offers?centreId=${centreId}`);
     expect(offers?.status()).toBe(200);
