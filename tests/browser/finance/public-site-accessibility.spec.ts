@@ -39,6 +39,44 @@ for (const viewport of viewports) {
   });
 }
 
+test("public booking selection and review stay usable across supported viewports", async ({ page }) => {
+  const centreId = process.env.FINANCE_BROWSER_CENTRE_ID;
+  const catalogueItemId = process.env.FINANCE_BROWSER_PUBLIC_BOOKING_CATALOGUE_ITEM_ID;
+  expect(centreId && catalogueItemId).toBeTruthy();
+
+  for (const viewport of viewports) {
+    await page.setViewportSize({ width: viewport.width, height: viewport.height });
+    const response = await page.goto("/book");
+    expect(response?.status(), `booking form renders at ${viewport.name}`).toBe(200);
+    await page.locator("form.r-book-layout select").first().selectOption(centreId!);
+    const service = page.getByLabel(/Synthetic public booking browser item/);
+    await expect(service).toBeVisible();
+    await service.check();
+    await page.getByLabel("First name").fill("Synthetic Viewport");
+    await page.getByLabel("Last name").fill(viewport.name);
+    await page.getByLabel("Email address").fill("viewport-check@invalid.test");
+    const preferredDate = new Date(Date.now() + 48 * 60 * 60 * 1000 - new Date().getTimezoneOffset() * 60_000)
+      .toISOString()
+      .slice(0, 10);
+    await page.getByLabel("Preferred date").fill(preferredDate);
+
+    await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    await page.getByRole("button", { name: /Review request/ }).focus();
+    await page.keyboard.press("Enter");
+    await expect(page).toHaveURL(/\/book\/review$/);
+    await expect(page.getByRole("heading", { name: "Not a confirmed booking" })).toBeVisible();
+    await expect(page.getByText(/It does not create an appointment, reserve a time, authorize a fee, or submit a payment/)).toBeVisible();
+    await expect(page.getByText("Synthetic Viewport " + viewport.name)).toBeVisible();
+    await expect(page.getByRole("button", { name: "Payment unavailable" })).toBeDisabled();
+    await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+
+    if (viewport !== viewports[viewports.length - 1]) {
+      await page.getByRole("link", { name: /Edit request/ }).click();
+      await expect(page).toHaveURL(/\/book$/);
+    }
+  }
+});
+
 test("public enquiry forms validate contact and persist synthetic topic requests at each viewport", async ({ page }) => {
   test.setTimeout(240_000);
   const centreId = process.env.FINANCE_BROWSER_CENTRE_ID;
