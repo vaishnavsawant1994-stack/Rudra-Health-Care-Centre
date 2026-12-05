@@ -2,9 +2,12 @@ import pg from "pg";
 import { expect, test } from "@playwright/test";
 
 const viewports = [
+  { name: "wide desktop", width: 1920, height: 1080 },
+  { name: "desktop", width: 1366, height: 768 },
   { name: "desktop", width: 1280, height: 900 },
   { name: "tablet", width: 768, height: 1024 },
   { name: "mobile", width: 390, height: 844 },
+  { name: "small mobile", width: 320, height: 720 },
 ] as const;
 
 const noOverflow = async (page: import("@playwright/test").Page) =>

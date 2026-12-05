@@ -3,9 +3,12 @@ import pg from "pg";
 import { expect, test } from "@playwright/test";
 
 const viewports = [
+  { name: "wide desktop", width: 1920, height: 1080 },
+  { name: "desktop", width: 1366, height: 768 },
   { name: "desktop", width: 1280, height: 900 },
   { name: "tablet", width: 768, height: 1024 },
   { name: "mobile", width: 390, height: 844 },
+  { name: "small mobile", width: 320, height: 720 },
 ] as const;
 
 for (const viewport of viewports) {
@@ -37,7 +40,7 @@ for (const viewport of viewports) {
 }
 
 test("public enquiry forms validate contact and persist synthetic topic requests at each viewport", async ({ page }) => {
-  test.setTimeout(120_000);
+  test.setTimeout(240_000);
   const centreId = process.env.FINANCE_BROWSER_CENTRE_ID;
   const databaseUrl = process.env.DATABASE_TEST_URL;
   expect(centreId && databaseUrl).toBeTruthy();

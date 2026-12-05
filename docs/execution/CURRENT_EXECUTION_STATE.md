@@ -12,6 +12,7 @@ Complete independently implementable Rudra Health OS engineering work from the e
 - Branch: `codex/rudra-review-8055f48`
 - Code/security fix checkpoint: `11b33b3dddef515fd1e271f779881025fa16672e`.
 - Durable tracker commit: `7ae006a859657c95f1f9bee0ba8bcf5a09e393d9`; push CI run `47497225129` passed all jobs.
+- Recovery/scenario crosswalk correction commit: `0c99d50d50f77ba8abd469f9f2b422e1292f9f47`; CI run `47497839085` was still running when this state was updated.
 - Full CI suite at `7ae006a`: 1,039/1,039 tests across 261 files; production build, inventory, disposable migration rehearsal, synthetic browser journey, dependency audits and full-history secret scan passed.
 - PR #11: open, draft, targets `master`; not merged or deployed.
 - Worktree was clean and equal to the remote branch at `7ae006a`; this follow-up register correction is being committed separately.
@@ -46,4 +47,4 @@ Source of truth: `docs/SCREEN_SPEC_178.md`, `docs/SCREEN_IMPLEMENTATION_MATRIX.c
 
 ## Next action
 
-Continue public-site completion by reconciling existing browser evidence screen-by-screen against W001–W026, then close uncovered functional and keyboard/accessibility gaps in connected groups. Do not rerun already-passing behavior without a code change or a specific regression risk. Approved visual references are unavailable in the current repository; record visual parity as pending and proceed with independent work.
+Continue public-site completion by reconciling existing browser evidence screen-by-screen against W001–W026. The current change adds the missing 1920px, 1366px and 320px responsive browser checks alongside 1280px, 768px and 390px. Await CI results, fix any real overflow or interaction defects, and update the evidence only after the actual run. Do not rerun unchanged behavior without a code change or specific regression risk. Approved visual references are unavailable in the current repository; record visual parity as pending and proceed with independent work.
