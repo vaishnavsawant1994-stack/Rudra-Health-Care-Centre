@@ -1,6 +1,6 @@
 # Phase 01 — Public Website & Discovery (W001–W026)
 
-Register baseline: 13 November 2026; evidence updated 3 December 2026
+Register baseline: 13 November 2026; evidence updated 5 December 2026
 Repository: `rudra-health-os`
 Data used: synthetic fixtures only
 
@@ -12,9 +12,9 @@ Data used: synthetic fixtures only
 | Partially implemented; automated evidence exists for some behaviors | 17 |
 | Restricted by policy, identity, clinical or legal approvals | 9 |
 | Fully implemented and accepted screen-by-screen | 0 |
-| Manual browser, responsive and accessibility acceptance pending | 26 |
+| Manual visual, comprehensive accessibility and Owner/QA acceptance pending | 26 |
 
-“Partially implemented” means that the route or grouped workflow exists and some behavior is covered by source or automated checks. It does not mean every required control, design detail or scenario is complete. Restricted screens have safe unavailable/explanatory behavior; this is not completion of the gated capability. No manual browser acceptance was performed, and no screen is accepted.
+“Partially implemented” means that the route or grouped workflow exists and some behavior is covered by source or automated checks. It does not mean every required control, design detail or scenario is complete. Restricted screens have safe unavailable/explanatory behavior; this is not completion of the gated capability. Scoped synthetic Chromium browser paths now exist for several screens, including W023-W026; comprehensive manual accessibility and visual review, and Owner/QA acceptance, remain pending. No screen is finally accepted.
 
 ## Screen-by-screen register
 
@@ -42,10 +42,10 @@ Data used: synthetic fixtures only
 | W020 | Partner/franchise enquiry | `/partner` | Partial; intentional redirect to `/partners`; partner enquiry and gated inactive conversion tested synthetically. | No approval/agreement implied; authorized partner review required. | Pending |
 | W021 | Contact & help centre | `/contact` | Partial; centre-routed enquiry; staff task assignment uses `tasks.assign` and centre scope. | No external communications provider; verify staff assignment in browser. | Pending |
 | W022 | Frequently asked questions | `/faq` | Partial; Chromium searched booking guidance, verified safe acknowledgement language, keyboard-activated a matching answer shortcut, and tested topic/no-results behavior at 1280/768/390px. | Public content review, remaining controls, comprehensive accessibility and visual comparison. | Pending |
-| W023 | Health education / blog | `/health-guides` | Restricted; limited educational content marked pending clinical review and noindex. | Clinical sign-off before public discoverability. | Pending |
-| W024 | Health article detail | `/health-guides/[slug]` | Restricted; finite allow-list; unknown slug 404; noindex. | Clinical review and approval of each article. | Pending |
-| W025 | Promotions & offers | `/offers` | Restricted; displays only published catalogue packages; no unapproved promotion claim. | Approved pricing, promotions and catalogue publication. | Pending |
-| W026 | Privacy, terms, disclosures & accessibility | `/legal/[page]` | Restricted; draft summaries; local cookie preference control does not activate tracking providers. | Legal issuer approval, final notices and consent policy/provider decision. | Pending |
+| W023 | Health education / blog | `/health-guides` | Functional path verified: keyboard topic card reaches the finite guide; pending-review/noindex disclosure preserved. | Clinical sign-off before public discoverability; content-management/search requirements remain incomplete. | Pending |
+| W024 | Health article detail | `/health-guides/[slug]` | Functional path verified: citation and service/contact links work; unknown slug shows not-found content and noindex. | Review date and share control absent; clinical review and approval required before publication. | Pending |
+| W025 | Promotions & offers | `/offers` | Functional path verified: synthetic published package, price/disclosures and centre/catalogue-preserving booking request link. | Approved pricing/promotion policy, complete terms and catalogue publication controls remain pending. | Pending |
+| W026 | Privacy, terms, disclosures & accessibility | `/legal/[page]` | Functional path verified: draft notice link and keyboard-operated local cookie preferences save/reset; optional providers stay disabled. | Legal issuer approval, final notices, consent policy/provider decision and complete accessibility checks remain pending. | Pending |
 
 ## Evidence from this checkpoint
 
@@ -129,3 +129,12 @@ Prepare Phase 02 portal foundations only after the prerequisites in [`PHASE_02_P
 - At 1920, 1366, 1280, 768, 390 and 320px, W010 valid receipt references displayed only the opaque UUID, malformed references were not reflected, and robots/referrer metadata remained noindex/no-referrer. The route made no API lookup. Existing HTTP 202 submission and CRM persistence evidence is a separate, previously verified path.
 - W014 redirected to its privacy-safe tracking explanation. W015's mapped report-access page and W016/W017 patient registration/sign-in pages showed their restricted state with inputs/actions disabled and no API lookup. No personal information was entered.
 - These tests verify that restricted capabilities remain unavailable; they do not satisfy the identity, consent, report-release, clinical or account-security prerequisites. No screen was promoted to technical completion or Owner/QA acceptance. Approved visual references and comprehensive accessibility review remain pending.
+
+## Public health, offer and policy interaction evidence - 5 December 2026
+
+- GitHub Actions push run [47545246420](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47545246420) and PR run [47545253639](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47545253639) passed all four jobs on commit `d3f279b5a26d0636e34b5ec8460d885d871caca6`. CI passed 1,039/1,039 automated tests across 261 files and **30/30 Chromium tests**, plus lint, TypeScript, production build, inventory reconciliation, disposable 0093–0102 migration rehearsal, dependency audits and full-history secret scan.
+- W023/W024: the health-topic card works by keyboard and reaches the finite guide; article citation and service/contact links work; unknown slugs show not-found content and remain noindex. W024 is not complete: its required review date and share control are absent, and clinical publication approval is pending.
+- W025: the published synthetic offer showed its price and non-promotion/availability disclosures; the request link preserved the centre and catalogue item. No discount, redemption or booking confirmation was asserted.
+- W026: the footer privacy link reached the draft notice; keyboard-operated local cookie preferences saved and reset device-local choices while optional providers remained disabled. Legal text remains draft.
+- The five relevant routes were checked at six widths (1920, 1366, 1280, 768, 390 and 320 CSS pixels) without horizontal overflow. The core interaction path ran at 1280px. No approved design images were available, and the run did not qualify full accessibility or Owner/QA acceptance. No technical-completion or approval field was promoted.
+- The first run exposed a 90-second timeout because one test repeated the entire multi-route interaction path at six widths. The assertions were preserved while the functional journey and viewport checks were separated; the final run passed.

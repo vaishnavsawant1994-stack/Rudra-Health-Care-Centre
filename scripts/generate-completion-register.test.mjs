@@ -17,8 +17,8 @@ describe("master completion register generator", () => {
 
     expect(register.totals).toMatchObject({
       canonicalScreens: 178,
-      recordedFunctionalPaths: 58,
-      routeOnlyOrRestrictionEvidence: 12,
+      recordedFunctionalPaths: 62,
+      routeOnlyOrRestrictionEvidence: 8,
       workflows: 15,
       acceptanceScenarios: 40,
       trackedDefectsAndReleaseTasks: 12,

@@ -5,7 +5,7 @@
     "path": "docs/SCREEN_SPEC_178.md",
     "sha256": "27c93e0b94a375a252b5ca784c6445eb63299f66285b863249883b097bfa11ed"
   },
-  "repositoryHead": "58dffd26cb328f4400c9889fc3ffa4476fe8ee70",
+  "repositoryHead": "d3f279b5a26d0636e34b5ec8460d885d871caca6",
   "evidenceScope": "source-reference and route-mapping only; not functional, QA, visual or acceptance proof",
   "screens": [
     {
@@ -3847,7 +3847,7 @@
         {
           "path": "src/app/health-guides/[slug]/page.test.ts",
           "sha256": "69087446f74b6ca3e711a2f00f7266d095c8cdfe0b526bf2805cec9b4cb9a4c2",
-          "sourceModifiedAt": "2026-11-13T07:59:44.433Z"
+          "sourceModifiedAt": "2026-12-05T16:22:31.592Z"
         },
         {
           "path": "src/app/health-guides/page.test.ts",
@@ -4018,12 +4018,12 @@
         {
           "path": "src/app/health-guides/[slug]/page.test.ts",
           "sha256": "69087446f74b6ca3e711a2f00f7266d095c8cdfe0b526bf2805cec9b4cb9a4c2",
-          "sourceModifiedAt": "2026-11-13T07:59:44.433Z"
+          "sourceModifiedAt": "2026-12-05T16:22:31.592Z"
         },
         {
           "path": "src/app/health-guides/[slug]/page.tsx",
           "sha256": "92e6ff07dcfc774e5be6986c64ccdcab13d79c84bf34c16135efd6f40d4f6970",
-          "sourceModifiedAt": "2026-11-13T07:44:59.819Z"
+          "sourceModifiedAt": "2026-12-05T16:22:31.590Z"
         },
         {
           "path": "src/app/health-guides/page.test.ts",

@@ -16,7 +16,8 @@ Complete independently implementable Rudra Health OS engineering work from the e
 - Public receipt and patient-access restriction commit: 69fa3505bbc8685140c75aac207c72ad89b32256; push run 47537659371 and PR run 47537663294 passed all four jobs.
 - Full CI at 69fa350: 1,039/1,039 tests across 261 files; 23/23 Chromium tests passed. Build, lint, TypeScript, inventory, migration rehearsal, dependency audits and full-history secret scan passed.
 - PR #11: open, draft, targets master; not merged or deployed.
-- Current CI-verified source commit is 69fa350.
+- Current CI-verified source commit is `d3f279b5a26d0636e34b5ec8460d885d871caca6`; both latest push and PR CI runs passed: [47545246420](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47545246420) and [47545253639](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47545253639).
+- Latest CI: 1,039/1,039 Vitest tests across 261 files; 30/30 Chromium tests; lint, typecheck, production build, inventory reconciliation, disposable 0093–0102 migration rehearsal, dependency audits and full-history secret scan passed.
 
 ## Completed at the last verified code checkpoint
 
@@ -34,7 +35,7 @@ Source of truth: `docs/SCREEN_SPEC_178.md`, `docs/SCREEN_IMPLEMENTATION_MATRIX.c
 
 - 178 canonical screens: 151 partial, 27 restricted.
 - The matrix still records 0 technically complete and 0 Owner/QA accepted; this execution did not promote screens.
-- Consolidated evidence ledger: 58 functional paths, 9 route-only records, 3 verified restriction states, 108 screens without a screen-specific browser entry. These counts are evidence dimensions and can overlap with implementation classifications.
+- Consolidated evidence ledger after the latest browser run: 62 functional paths, 1 route-only record, 7 verified restriction states, 108 screens without a screen-specific browser entry. These are mutually exclusive evidence-ledger states that sum to 178; they are not screen-completion classifications.
 - 15 workflows and 40 acceptance scenarios are in `WORKFLOW_ACCEPTANCE_TRACKER.md`. `NOT_ASSESSED` means criteria have not yet been reconciled to existing evidence; it does not assert the behavior fails.
 - Run `npm run register:completion` after source evidence changes. The generator does not edit protected completion or Owner/QA fields.
 
@@ -48,6 +49,8 @@ Source of truth: `docs/SCREEN_SPEC_178.md`, `docs/SCREEN_IMPLEMENTATION_MATRIX.c
 - OPS-01: inventory, procurement, quality/CAPA, SOP/training and related operational contracts require implementation and/or approved domain rules.
 
 ## Latest completed task
+
+- Verified W023–W026 public health, offer and policy paths in Chromium; corrected the W023 topic link to the implemented W024 route and split the slow multi-viewport test while preserving its assertions. See [`PHASE_01_PUBLIC_ACCEPTANCE.md`](../PHASE_01_PUBLIC_ACCEPTANCE.md) and [`SCREEN_FUNCTIONAL_EVIDENCE.json`](../SCREEN_FUNCTIONAL_EVIDENCE.json). W024 review-date/share controls and clinical publication approval remain incomplete.
 
 - Recorded GitHub Actions run 47498593756 against ef98528 for applicable public functional paths on W001-W006, W011-W013 and W018-W022. Six configured viewport widths passed overflow assertions.
 - On 6da3948, the Playwright suite passed 22/22; booking selection/review checked W007/W008 at six viewport widths. On 69fa350, the suite passed 23/23 and verified W010 safe valid/malformed receipts and W014-W017 restriction states at six widths, with no API lookup.

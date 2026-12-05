@@ -534,35 +534,35 @@
     },
     {
       "id": "W023",
-      "status": "BROWSER_ROUTE_RENDERED",
-      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-      "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-      "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-      "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+      "status": "FUNCTIONAL_PATH_VERIFIED",
+      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47545246420",
+      "evidenceRecordCommit": "d3f279b5a26d0636e34b5ec8460d885d871caca6",
+      "evidence": "Production-mode Chromium followed the health-topic card using keyboard Enter from /health-guides to the allowed preventive-care guide; the hub showed pending clinical review and noindex. Six responsive route checks passed at desktop, tablet and mobile widths.",
+      "limitations": "Public discoverability, search/indexing and additional clinical content remain restricted pending clinical approval. This is one functional path, not full accessibility, design-reference or Owner/QA acceptance."
     },
     {
       "id": "W024",
-      "status": "BROWSER_ROUTE_RENDERED",
-      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-      "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-      "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-      "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+      "status": "FUNCTIONAL_PATH_VERIFIED",
+      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47545246420",
+      "evidenceRecordCommit": "d3f279b5a26d0636e34b5ec8460d885d871caca6",
+      "evidence": "Chromium verified the approved finite article, external WHO citation, catalogue/centre/contact navigation and unknown-slug not-found content with noindex. Keyboard navigation opened the article from W023; six responsive route checks passed.",
+      "limitations": "The article has no approved clinical publication, reviewed date or share control; the route remains noindex and clinically gated. Visual-reference, complete accessibility and Owner/QA acceptance are pending."
     },
     {
       "id": "W025",
-      "status": "BROWSER_ROUTE_RENDERED",
-      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-      "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-      "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-      "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+      "status": "FUNCTIONAL_PATH_VERIFIED",
+      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47545246420",
+      "evidenceRecordCommit": "d3f279b5a26d0636e34b5ec8460d885d871caca6",
+      "evidence": "Production-mode Chromium displayed a synthetic published package, its ₹325.00 price, non-promotional/availability disclosures and a booking-request link prefilled with the selected centre and catalogue item. Six responsive route checks passed.",
+      "limitations": "No discount, redemption, booking confirmation or price approval was asserted. Full terms/eligibility, accessibility, approved visual comparison and Owner/QA review remain pending."
     },
     {
       "id": "W026",
-      "status": "BROWSER_ROUTE_RENDERED",
-      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-      "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-      "evidence": "Canonical public route rendered in Chromium at desktop, tablet and mobile widths as part of the 26-route/78-viewport check.",
-      "limitations": "Route rendering is not proof of working screen controls. Screen-specific functional, accessibility, design-reference and Owner/QA reviews remain pending."
+      "status": "FUNCTIONAL_PATH_VERIFIED",
+      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47545246420",
+      "evidenceRecordCommit": "d3f279b5a26d0636e34b5ec8460d885d871caca6",
+      "evidence": "Chromium followed the footer privacy link to its draft notice, keyboard-opened local cookie preferences, saved and reset device-local choices, and verified optional providers remain disabled. Six responsive route checks passed.",
+      "limitations": "Privacy/legal text remains draft pending legal approval; no optional provider is enabled. This scoped path does not qualify full privacy compliance, accessibility, visual parity or Owner/QA acceptance."
     }
   ]
 }
