@@ -8,14 +8,14 @@ Complete independently implementable Rudra Health OS engineering work from the e
 
 ## Repository checkpoint
 
-- Repository: `vaishnavsawant1994-stack/Rudra-Health-Care-Centre`
-- Branch: `codex/rudra-review-8055f48`
-- Code/security fix checkpoint: `11b33b3dddef515fd1e271f779881025fa16672e`.
-- Durable tracker commit: `7ae006a859657c95f1f9bee0ba8bcf5a09e393d9`; push CI run `47497225129` passed all jobs.
-- Recovery/scenario crosswalk correction commit: `0c99d50d50f77ba8abd469f9f2b422e1292f9f47`; CI run `47497839085` was still running when this state was updated.
-- Full CI suite at `7ae006a`: 1,039/1,039 tests across 261 files; production build, inventory, disposable migration rehearsal, synthetic browser journey, dependency audits and full-history secret scan passed.
-- PR #11: open, draft, targets `master`; not merged or deployed.
-- Worktree was clean and equal to the remote branch at `7ae006a`; this follow-up register correction is being committed separately.
+- Repository: vaishnavsawant1994-stack/Rudra-Health-Care-Centre
+- Branch: codex/rudra-review-8055f48
+- Code/security fix checkpoint: 11b33b3dddef515fd1e271f779881025fa16672e.
+- Durable tracker commit: 7ae006a859657c95f1f9bee0ba8bcf5a09e393d9; CI run 47497225129 passed all jobs.
+- Public responsive browser acceptance commit: ef9852843ac9682045fbe2d2424edadc38ac7655; CI run 47498593756 passed all jobs.
+- Full CI at ef98528: 1,039/1,039 tests across 261 files; 21 Chromium tests passed, including applicable public interactions at 1920, 1366, 1280, 768, 390 and 320px. Build, lint, TypeScript, inventory, migration rehearsal, dependency audits and full-history secret scan passed.
+- PR #11: open, draft, targets master; not merged or deployed.
+- The CI-verified source commit was ef98528; this follow-up records evidence only and does not change application behavior.
 
 ## Completed at the last verified code checkpoint
 
@@ -46,6 +46,22 @@ Source of truth: `docs/SCREEN_SPEC_178.md`, `docs/SCREEN_IMPLEMENTATION_MATRIX.c
 - ACCEPT-01: approved design references, comprehensive accessibility/manual review and Owner/QA sign-off remain outstanding.
 - OPS-01: inventory, procurement, quality/CAPA, SOP/training and related operational contracts require implementation and/or approved domain rules.
 
+## Latest completed task
+
+- Recorded GitHub Actions run 47498593756 against commit ef98528 for applicable public functional paths on W001-W006, W011-W013 and W018-W022. The run checked six configured viewport widths and passed horizontal-overflow assertions.
+- The expanded public browser job passed 21 tests. W007/W008/W010 retain earlier journey evidence; this run does not claim six-viewport coverage for them.
+- Updated the canonical evidence ledger and regenerated the 178-screen master task register. No technical-completion or Owner/QA field was changed.
+- Focused completion-register regression test and lint passed.
+
+## Open blockers
+
+- SEC-01: formal security review of nine narrowly fingerprinted historical Gitleaks matches remains pending although current full-history CI passes.
+- DB-01 / REC-01: synthetic populated recovery and disposable migration rehearsal pass in CI; persistent-development and production recovery/migration qualification remain open. Persistent DB was untouched.
+- SCAN-01: real malware scanner qualification and report-release policy remain open.
+- PRIV-01 / CLN-01 / FIN-01 / EXT-01: patient identity/consent, clinical SOPs, legal finance rules and external provider permissions require authorized decisions.
+- ACCEPT-01: approved design references, comprehensive manual accessibility review and Owner/QA sign-off remain outstanding.
+- OPS-01: inventory, procurement, quality/CAPA, SOP/training and related operational contracts require implementation and/or approved domain rules.
+
 ## Next action
 
-Continue public-site completion by reconciling existing browser evidence screen-by-screen against W001-W026. The current change adds 1920px, 1366px and 320px responsive browser checks alongside 1280px, 768px and 390px. CI run `47498054868` failed before browser execution because duplicate desktop viewport labels produced duplicate Playwright test titles; the labels are fixed and `npm run test:browser:finance -- --list` lists 21 tests. Await actual browser execution on the corrected commit, fix any confirmed overflow or interaction defect, and update evidence only after execution. Approved visual references are unavailable; visual parity remains pending.
+Continue public-site acceptance reconciliation by covering permitted interactions not yet verified from W001-W026. Do not repeat the paths above unless relevant code changes or regression risk justify it. Start with W007/W008/W010 review/acknowledgement controls and W014-W017 denial/redirect states; preserve payment and patient-identity restrictions. Approved design references are unavailable, so visual parity remains pending.

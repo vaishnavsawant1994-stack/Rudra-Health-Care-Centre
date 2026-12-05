@@ -36,6 +36,10 @@ describe("master completion register generator", () => {
     expect(register.trackedDefectsAndReleaseTasks.map((task) => task.id)).toContain("REC-01");
     expect(register.screens.every((screen) => screen.ownerQaAcceptance.includes("Pending"))).toBe(true);
     expect(register.screens.every((screen) => screen.implementation.includes("Partially implemented") || screen.implementation.includes("Blocked by external decision"))).toBe(true);
+    expect(register.screens.find((screen) => screen.id === "W001")).toMatchObject({
+      functionalEvidenceUrl: "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756",
+      functionalEvidenceCommit: "ef9852843ac9682045fbe2d2424edadc38ac7655",
+    });
     expect(tracker).toContain("WF15");
     expect(tracker).toContain("ACC-040");
     expect(tracker).toContain("NOT_ASSESSED");

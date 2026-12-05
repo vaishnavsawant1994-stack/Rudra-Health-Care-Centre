@@ -180,6 +180,8 @@ const screens = matrix.map((row) => {
     implementation: row["Implementation status (evidence-based)"],
     acceptance: row["Acceptance status"],
     functionalEvidenceStatus: proof?.status ?? "NO_SCREEN_SPECIFIC_FUNCTIONAL_PATH_RECORDED",
+    functionalEvidenceUrl: proof?.evidenceUrl ?? null,
+    functionalEvidenceCommit: proof?.evidenceRecordCommit ?? null,
     functionalEvidence: proof?.evidence ?? null,
     functionalEvidenceLimitations: proof?.limitations ?? "No screen-specific browser evidence is recorded in the consolidated ledger.",
     visualReferenceStatus: row["Visual reference status"],

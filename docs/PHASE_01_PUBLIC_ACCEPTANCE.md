@@ -107,3 +107,11 @@ Prepare Phase 02 portal foundations only after the prerequisites in [`PHASE_02_P
 - A synthetic catalogue version with no verified price creates an order in `PENDING_VERIFICATION` with no total. The F002 collection-job API rejects progression until the diagnostic order is confirmed; the test verifies no collection job was created. This is intentional gating, not a completed order/collection/report/finance workflow.
 - The test covers idempotent lead-to-patient, appointment and order retries, centre denial for appointment creation, persisted audit events, and absence of plaintext collection address. It uses a dedicated disposable PostgreSQL schema. No browser session was used against the persistent development database.
 - Full suite after this addition: **955/955 across 240 files**; lint, TypeScript, build (406 route entries) and inventory reconciliation passed. Manual visual, responsive, accessibility and Owner/QA acceptance remain pending.
+
+
+## Expanded responsive browser evidence - 5 December 2026
+
+- GitHub Actions push run [47498593756](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47498593756) passed on commit ef9852843ac9682045fbe2d2424edadc38ac7655. All four CI jobs passed. The full automated suite passed 1,039/1,039 across 261 files; 21 Chromium tests passed, along with lint, TypeScript, production build, inventory reconciliation, disposable migration rehearsal, dependency audits and full-history secret scan.
+- Applicable public interactions for W001-W006, W011-W013 and W018-W022 ran against the production-mode application at 1920x1080, 1366x768, 1280x900, 768x1024, 390x844 and 320x720. Horizontal-overflow assertions passed. The checks cover the scoped homepage/About navigation, catalogue and package paths, centre discovery, enquiry forms and FAQ behavior already described in earlier evidence sections.
+- This does not extend six-viewport coverage to W007/W008/W010; their earlier booking journey evidence remains separate. It does not establish complete control coverage, comprehensive screen-reader audit, approved-reference visual parity or Owner/QA acceptance. No screen was promoted to technically complete.
+- Tests used synthetic CI data only. The persistent development database and external providers were not used.
