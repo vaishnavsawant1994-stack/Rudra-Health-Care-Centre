@@ -66,7 +66,7 @@ test("public booking selection and review stay usable across supported viewports
     await expect(page).toHaveURL(/\/book\/review$/);
     await expect(page.getByRole("heading", { name: "Not a confirmed booking" })).toBeVisible();
     await expect(page.getByText(/It does not create an appointment, reserve a time, authorize a fee, or submit a payment/)).toBeVisible();
-    await expect(page.getByText("Synthetic Viewport " + viewport.name)).toBeVisible();
+    await expect(page.locator(".r-book-main").getByText("Synthetic Viewport " + viewport.name, { exact: true })).toBeVisible();
     await expect(page.getByRole("button", { name: "Payment unavailable" })).toBeDisabled();
     await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 
