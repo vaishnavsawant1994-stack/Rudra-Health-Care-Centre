@@ -123,7 +123,9 @@ test("health guide, package offer and legal preference journeys use live routes 
     await expect(page.locator(".rc-article-page article").getByRole("link", { name: "Contact Rudra" })).toHaveAttribute("href", "/contact");
     await noHorizontalOverflow(page);
     const unknownArticle = await page.goto("/health-guides/unknown-synthetic-guide");
-    expect(unknownArticle?.status()).toBe(404);
+    expect([200, 404], "Cache Components can stream the not-found UI after starting a 200 response").toContain(unknownArticle?.status());
+    await expect(page.getByRole("heading", { level: 1, name: "Preventive health checkups: questions to discuss" })).toHaveCount(0);
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
 
     const offers = await page.goto(`/offers?centreId=${centreId}`);
     expect(offers?.status()).toBe(200);

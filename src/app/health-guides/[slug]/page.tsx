@@ -7,9 +7,6 @@ export const metadata = {
   robots: { index: false, follow: false },
 };
 
-// Health guidance is deliberately a finite allowlist until reviewed content is approved.
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return [{ slug: "preventive-checkups" }];
 }

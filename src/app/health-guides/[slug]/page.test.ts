@@ -4,7 +4,7 @@ const notFound = vi.hoisted(() => vi.fn(() => { throw new Error("not found"); })
 vi.mock("next/navigation", () => ({ notFound }));
 
 import HealthGuidePage from "./page";
-import { metadata, generateStaticParams, dynamicParams } from "./page";
+import { metadata, generateStaticParams } from "./page";
 
 describe("public health guide detail route", () => {
   it("allows only the existing general-information article", async () => {
@@ -13,6 +13,5 @@ describe("public health guide detail route", () => {
     expect(notFound).toHaveBeenCalledOnce();
     expect(metadata.robots).toEqual({ index: false, follow: false });
     expect(generateStaticParams()).toEqual([{ slug: "preventive-checkups" }]);
-    expect(dynamicParams).toBe(false);
   });
 });
