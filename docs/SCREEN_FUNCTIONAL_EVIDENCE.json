@@ -407,17 +407,17 @@
     {
       "id": "W007",
       "status": "FUNCTIONAL_PATH_VERIFIED",
-      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-      "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-      "evidence": "Chromium submitted synthetic booking selections to the review step; selected catalogue version and collection preference survived.",
+      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47500949323",
+      "evidenceRecordCommit": "6da3948498db456790071b9178afddb8acf54fb8",
+      "evidence": "Chromium submitted synthetic booking selections to the review step; selected catalogue version and collection preference survived. On commit 6da3948, a fresh production-mode Chromium check selected a synthetic published service, completed the booking form, keyboard-opened /book/review, verified retained contact details and non-confirmation/payment-unavailable wording at 1920, 1366, 1280, 768, 390 and 320px; no horizontal overflow occurred.",
       "limitations": "Scoped public browser path only. Full control coverage, accessibility audit, approved-reference visual parity and Owner/QA approval remain pending."
     },
     {
       "id": "W008",
       "status": "FUNCTIONAL_PATH_VERIFIED",
-      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/blob/8345e69feed18182d207a38c23f547f865030895/docs/PHASE_01_PUBLIC_BROWSER_ACCEPTANCE_2026-11-18.md",
-      "evidenceRecordCommit": "8345e69feed18182d207a38c23f547f865030895",
-      "evidence": "Chromium displayed the submitted enquiry selections and fee choice while stating it was not a confirmed booking.",
+      "evidenceUrl": "https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47500949323",
+      "evidenceRecordCommit": "6da3948498db456790071b9178afddb8acf54fb8",
+      "evidence": "Chromium displayed the submitted enquiry selections and fee choice while stating it was not a confirmed booking. On commit 6da3948, a fresh production-mode Chromium check selected a synthetic published service, completed the booking form, keyboard-opened /book/review, verified retained contact details and non-confirmation/payment-unavailable wording at 1920, 1366, 1280, 768, 390 and 320px; no horizontal overflow occurred.",
       "limitations": "Scoped public browser path only. Full control coverage, accessibility audit, approved-reference visual parity and Owner/QA approval remain pending."
     },
     {
