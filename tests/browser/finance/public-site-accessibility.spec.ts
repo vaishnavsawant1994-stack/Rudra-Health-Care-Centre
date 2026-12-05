@@ -77,6 +77,61 @@ test("public booking selection and review stay usable across supported viewports
   }
 });
 
+test("public receipt and patient-access restrictions stay safe across supported viewports", async ({ page }) => {
+  const apiRequests: string[] = [];
+  const trackApiRequest = (request: import("@playwright/test").Request) => {
+    const pathname = new URL(request.url()).pathname;
+    if (pathname.startsWith("/api/")) apiRequests.push(pathname);
+  };
+  page.on("request", trackApiRequest);
+
+  for (const viewport of viewports) {
+    await page.setViewportSize({ width: viewport.width, height: viewport.height });
+
+    const malformedReceipt = await page.goto("/booking/success/not-a-receipt");
+    expect(malformedReceipt?.status()).toBe(200);
+    await expect(page.getByRole("heading", { name: "Receipt reference unavailable" })).toBeVisible();
+    await expect(page.getByText("not-a-receipt", { exact: true })).toHaveCount(0);
+    await expect(page.getByText(/This is not an appointment confirmation/)).toBeVisible();
+    await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+
+    const validReceiptId = "4ae7a2f8-5bd9-4f65-8a0c-4c2a1a9d03e1";
+    const validReceipt = await page.goto(`/booking/success/${validReceiptId}`);
+    expect(validReceipt?.status()).toBe(200);
+    await expect(page.getByRole("heading", { name: "Enquiry received for staff review" })).toBeVisible();
+    await expect(page.getByText(validReceiptId.toUpperCase())).toBeVisible();
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
+    await expect(page.locator('meta[name="referrer"]')).toHaveAttribute("content", "no-referrer");
+    await expect(page.getByText(/No slot was reserved and no payment was taken/)).toBeVisible();
+    await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+
+    await page.goto("/track");
+    await expect(page).toHaveURL(/\/track-booking$/);
+    await expect(page.getByRole("heading", { name: "Track your test or booking" })).toBeVisible();
+    await expect(page.getByRole("button", { name: /Check tracking availability/ })).toBeDisabled();
+    await expect(page.getByText(/No booking, patient or report data is being looked up or shown/)).toBeVisible();
+    await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+
+    for (const restricted of [
+      { route: "/report-access", heading: "Access your diagnostic reports", action: /Check report access/ },
+      { route: "/login", heading: "Welcome back to Rudra", action: /Patient sign-in is unavailable/ },
+      { route: "/register", heading: "Create your Rudra patient account", action: /Registration is unavailable/ },
+    ]) {
+      const response = await page.goto(restricted.route);
+      expect(response?.status(), `${restricted.route} renders its restricted state at ${viewport.name}`).toBe(200);
+      await expect(page.getByRole("heading", { name: restricted.heading })).toBeVisible();
+      await expect(page.getByRole("button", { name: restricted.action })).toBeDisabled();
+      await expect(page.getByText(/Do not enter personal or medical information here|No booking, patient or report data is being looked up or shown/)).toBeVisible();
+      const inputs = page.locator(".rp-access-form input");
+      for (const input of await inputs.all()) await expect(input).toBeDisabled();
+      await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    }
+  }
+
+  expect(apiRequests, "public receipt and gated patient routes perform no API lookup").toEqual([]);
+  page.off("request", trackApiRequest);
+});
+
 test("public enquiry forms validate contact and persist synthetic topic requests at each viewport", async ({ page }) => {
   test.setTimeout(240_000);
   const centreId = process.env.FINANCE_BROWSER_CENTRE_ID;
