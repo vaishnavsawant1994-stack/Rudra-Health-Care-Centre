@@ -24,6 +24,7 @@ Complete independently implementable Rudra Health OS engineering work from the e
 - Added workbook validation and route/parser regression tests.
 - Local verification: 1,038/1,038 Vitest tests; focused parser/route tests 5/5; inventory regression 24/24; lint, typecheck, production build (407 generated pages), full/production npm audit and clean install passed.
 - GitHub push run 47491267037 and PR run 47491270710 passed, including full tests/build/inventory, disposable migration rehearsal, synthetic finance browser journey, both dependency audits and full-history secret scan.
+- Tracker follow-up CI run `47497225129` passed 1,039/1,039 tests across 261 files, production build, inventory, migration rehearsal, synthetic finance browser, dependency audits and full-history secret scan.
 - No persistent development database changes. No merge or deployment.
 
 ## Current screen/evidence baseline
@@ -47,4 +48,4 @@ Source of truth: `docs/SCREEN_SPEC_178.md`, `docs/SCREEN_IMPLEMENTATION_MATRIX.c
 
 ## Next action
 
-Continue public-site completion by reconciling existing browser evidence screen-by-screen against W001–W026. The current change adds the missing 1920px, 1366px and 320px responsive browser checks alongside 1280px, 768px and 390px. Await CI results, fix any real overflow or interaction defects, and update the evidence only after the actual run. Do not rerun unchanged behavior without a code change or specific regression risk. Approved visual references are unavailable in the current repository; record visual parity as pending and proceed with independent work.
+Continue public-site completion by reconciling existing browser evidence screen-by-screen against W001-W026. The current change adds 1920px, 1366px and 320px responsive browser checks alongside 1280px, 768px and 390px. CI run `47498054868` failed before browser execution because duplicate desktop viewport labels produced duplicate Playwright test titles; the labels are fixed and `npm run test:browser:finance -- --list` lists 21 tests. Await actual browser execution on the corrected commit, fix any confirmed overflow or interaction defect, and update evidence only after execution. Approved visual references are unavailable; visual parity remains pending.

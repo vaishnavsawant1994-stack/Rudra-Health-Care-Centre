@@ -3,8 +3,8 @@ import { expect, test } from "@playwright/test";
 
 const viewports = [
   { name: "wide desktop", width: 1920, height: 1080 },
-  { name: "desktop", width: 1366, height: 768 },
-  { name: "desktop", width: 1280, height: 900 },
+  { name: "desktop 1366", width: 1366, height: 768 },
+  { name: "desktop 1280", width: 1280, height: 900 },
   { name: "tablet", width: 768, height: 1024 },
   { name: "mobile", width: 390, height: 844 },
   { name: "small mobile", width: 320, height: 720 },
