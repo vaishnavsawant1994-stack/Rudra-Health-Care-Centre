@@ -21,6 +21,7 @@ describe("master completion register generator", () => {
       routeOnlyOrRestrictionEvidence: 12,
       workflows: 15,
       acceptanceScenarios: 40,
+      trackedDefectsAndReleaseTasks: 12,
     });
     expect(new Set(register.screens.map((screen) => screen.id)).size).toBe(178);
     expect(register.workflows.map((workflow) => workflow.id)).toEqual(
@@ -29,6 +30,10 @@ describe("master completion register generator", () => {
     expect(register.acceptanceScenarios.map((scenario) => scenario.id)).toEqual(
       Array.from({ length: 40 }, (_, index) => `ACC-${String(index + 1).padStart(3, "0")}`),
     );
+    const allScreenIds = new Set(register.screens.map((screen) => screen.id));
+    expect(register.workflows.every((workflow) => workflow.relatedScreenIds.every((id) => allScreenIds.has(id)))).toBe(true);
+    expect(register.acceptanceScenarios.every((scenario) => scenario.relatedScreenIds.every((id) => allScreenIds.has(id)))).toBe(true);
+    expect(register.trackedDefectsAndReleaseTasks.map((task) => task.id)).toContain("REC-01");
     expect(register.screens.every((screen) => screen.ownerQaAcceptance.includes("Pending"))).toBe(true);
     expect(register.screens.every((screen) => screen.implementation.includes("Partially implemented") || screen.implementation.includes("Blocked by external decision"))).toBe(true);
     expect(tracker).toContain("WF15");

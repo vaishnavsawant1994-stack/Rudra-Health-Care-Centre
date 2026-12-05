@@ -10,9 +10,11 @@ Complete independently implementable Rudra Health OS engineering work from the e
 
 - Repository: `vaishnavsawant1994-stack/Rudra-Health-Care-Centre`
 - Branch: `codex/rudra-review-8055f48`
-- Last verified pushed commit: `11b33b3dddef515fd1e271f779881025fa16672e`
+- Code/security fix checkpoint: `11b33b3dddef515fd1e271f779881025fa16672e`.
+- Durable tracker commit: `7ae006a859657c95f1f9bee0ba8bcf5a09e393d9`; push CI run `47497225129` passed all jobs.
+- Full CI suite at `7ae006a`: 1,039/1,039 tests across 261 files; production build, inventory, disposable migration rehearsal, synthetic browser journey, dependency audits and full-history secret scan passed.
 - PR #11: open, draft, targets `master`; not merged or deployed.
-- Worktree at checkpoint: clean and equal to the remote branch.
+- Worktree was clean and equal to the remote branch at `7ae006a`; this follow-up register correction is being committed separately.
 
 ## Completed at the last verified code checkpoint
 
@@ -36,7 +38,7 @@ Source of truth: `docs/SCREEN_SPEC_178.md`, `docs/SCREEN_IMPLEMENTATION_MATRIX.c
 ## Open blockers
 
 - SEC-01: formal security review of the nine narrowly fingerprinted historical Gitleaks matches remains pending even though the current full-history CI scan passes.
-- DB-01 / REC-01: populated-data migration and full database + encrypted document + key recovery qualification remain open; persistent database remains protected.
+- DB-01 / REC-01: CI has a passing populated synthetic schema + encrypted document + test-only key restore drill and an empty-schema migration rehearsal. Persistent-development and production recovery/migration qualification remain open; persistent database remains protected.
 - SCAN-01: real malware scanner qualification and report-release policy remain open.
 - PRIV-01 / CLN-01 / FIN-01 / EXT-01: patient identity/consent, clinical SOPs, legal finance rules and external provider permissions require authorized decisions.
 - ACCEPT-01: approved design references, comprehensive accessibility/manual review and Owner/QA sign-off remain outstanding.

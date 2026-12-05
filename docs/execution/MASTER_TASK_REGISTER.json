@@ -3,7 +3,8 @@
   "sourceOfTruth": [
     "docs/SCREEN_SPEC_178.md",
     "docs/SCREEN_IMPLEMENTATION_MATRIX.csv",
-    "docs/SCREEN_FUNCTIONAL_EVIDENCE.json"
+    "docs/SCREEN_FUNCTIONAL_EVIDENCE.json",
+    "docs/FINAL_DEFECT_REGISTER.md"
   ],
   "rules": [
     "Functional-path evidence is not technical completion.",
@@ -15,7 +16,8 @@
     "recordedFunctionalPaths": 58,
     "routeOnlyOrRestrictionEvidence": 12,
     "workflows": 15,
-    "acceptanceScenarios": 40
+    "acceptanceScenarios": 40,
+    "trackedDefectsAndReleaseTasks": 12
   },
   "screens": [
     {
@@ -3762,121 +3764,377 @@
       "id": "WF01",
       "title": "New walk-in patient → order → report",
       "touchpoints": "W003/W005 → R011/R012 → R002/R004 → R009 → B002/B005 → L002/L003 → L005/L006 → L008/L009/L013 → L014 → P005/P009",
+      "relatedScreenIds": [
+        "W003",
+        "W005",
+        "R011",
+        "R012",
+        "R002",
+        "R004",
+        "R009",
+        "B002",
+        "B005",
+        "L002",
+        "L003",
+        "L005",
+        "L006",
+        "L008",
+        "L009",
+        "L013",
+        "L014",
+        "P005",
+        "P009"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "W003",
+        "W005",
+        "R002",
+        "B005",
+        "L006"
+      ],
       "requirement": "Reception verifies identity and current test code; no lab stage is labeled completed without evidence; verified patient receives report notice.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF02",
       "title": "Website booking and home collection",
       "touchpoints": "W003/W005 → W007 → W008 → W009 (if online pay) → W010 → R007/F002 → F001/F003 → F004/F006 → F007/F008/F010 → F011 → L003 → L005/L006 → L013/L014 → P005",
+      "relatedScreenIds": [
+        "W003",
+        "W005",
+        "W007",
+        "W008",
+        "W009",
+        "W010",
+        "R007",
+        "F002",
+        "F001",
+        "F003",
+        "F004",
+        "F006",
+        "F007",
+        "F008",
+        "F010",
+        "F011",
+        "L003",
+        "L005",
+        "L006",
+        "L013",
+        "L014",
+        "P005"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "W003",
+        "W005",
+        "W007",
+        "W008",
+        "W010",
+        "R007",
+        "L006"
+      ],
       "requirement": "Booking and payer events are idempotent; staff may record an appropriately documented manual payment.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF03",
       "title": "Family member booking and report privacy",
       "touchpoints": "P003 → P004 (authorization check) → W007 → P006/P005 → P009 (separate access check)",
+      "relatedScreenIds": [
+        "P003",
+        "P004",
+        "W007",
+        "P006",
+        "P005",
+        "P009"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "W007"
+      ],
       "requirement": "A primary family organizer may manage appointments without automatically seeing adult family medical reports. Revocation blocks previously shared links when technically under Rudra control.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF04",
       "title": "Sample received, rejected and recollected",
       "touchpoints": "F008 → F011 → L003 → L004 reject → L010 → O006 → F002 → F008(new sample)",
+      "relatedScreenIds": [
+        "F008",
+        "F011",
+        "L003",
+        "L004",
+        "L010",
+        "O006",
+        "F002"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "O006"
+      ],
       "requirement": "Record exact sample and rejection reason; do not erase original. Notify customer with a safe, non-alarming explanation; update promised reporting time only when justified.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF05",
       "title": "Failed or delayed home visit",
       "touchpoints": "F001/F006 → F012 → O006/O007 → R007/P007 → P005/A013",
+      "relatedScreenIds": [
+        "F001",
+        "F006",
+        "F012",
+        "O006",
+        "O007",
+        "R007",
+        "P007",
+        "P005",
+        "A013"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "O006",
+        "R007",
+        "A013"
+      ],
       "requirement": "Due-time thresholds are centre-configurable; failed jobs never appear collected. Customer can ask for human help.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF06",
       "title": "Manual lab status and eventual API migration",
       "touchpoints": "L008 link IDs → L009 record verified source/status → L016/P005 → L012 import review",
+      "relatedScreenIds": [
+        "L008",
+        "L009",
+        "L016",
+        "P005",
+        "L012"
+      ],
+      "existingFunctionalEvidenceScreenIds": [],
       "requirement": "then `S006/S007` once approved APIs exist. Use mapping, idempotency, provenance and discrepancy review. A verified external notification supersedes neither evidence nor correction history.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF07",
       "title": "Report ingestion, partial results and revised reports",
       "touchpoints": "L013 → L015 (if partial/revised) → L014 → P009 → A013",
+      "relatedScreenIds": [
+        "L013",
+        "L015",
+        "L014",
+        "P009",
+        "A013"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "A013"
+      ],
       "requirement": "Preserve original and replacement versions; revoke superseded links where controlled; do not display report details on unverified communication channels.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF08",
       "title": "Rudra or Metropolis invoice issuance",
       "touchpoints": "R009 → B003 → B002 select approved issuer → B004 → B005/B006 → P010",
+      "relatedScreenIds": [
+        "R009",
+        "B003",
+        "B002",
+        "B004",
+        "B005",
+        "B006",
+        "P010"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "B003",
+        "B005",
+        "B006"
+      ],
       "requirement": "; for Metropolis-origin document use authorized linking rather than generating a duplicate legal invoice. In both cases show separately the Rudra home collection service charge when applicable.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF09",
       "title": "Refund, cancellation and adjustment",
       "touchpoints": "P007/A007 → B007 → approval via O006 → B006/B015 → P010/A013",
+      "relatedScreenIds": [
+        "P007",
+        "A007",
+        "B007",
+        "O006",
+        "B006",
+        "B015",
+        "P010",
+        "A013"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "A007",
+        "O006",
+        "B006",
+        "A013"
+      ],
       "requirement": "Refunds require source payment verification, reason, authorization and customer communication; cancellations do not silently delete sample history.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF10",
       "title": "Doctor referral and follow-up",
       "touchpoints": "C001/C002/C003 → R013/R009 → C005 → R006/C004",
+      "relatedScreenIds": [
+        "C001",
+        "C002",
+        "C003",
+        "R013",
+        "R009",
+        "C005",
+        "R006",
+        "C004"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "C001",
+        "C002",
+        "C003",
+        "R013",
+        "C005",
+        "C004"
+      ],
       "requirement": "Only permitted referring-doctor info is shared; no unauthorized medical or patient marketing disclosure; apply ethical referral rules.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF11",
       "title": "Corporate health camp",
       "touchpoints": "W018 → C007/C008 → C009 → R008/R012 → F007/L003 → B012 → C008",
+      "relatedScreenIds": [
+        "W018",
+        "C007",
+        "C008",
+        "C009",
+        "R008",
+        "R012",
+        "F007",
+        "L003",
+        "B012"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "W018",
+        "C007",
+        "C008",
+        "R008"
+      ],
       "requirement": "Employee results and consent stay separate from employer-level aggregate operational reporting.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF12",
       "title": "Inbound web/WhatsApp/AI call → lead → booking",
       "touchpoints": "A001/A002/A003 → A004/A005 → R013/R014 → W007/R008 → R010 → P005",
+      "relatedScreenIds": [
+        "A001",
+        "A002",
+        "A003",
+        "A004",
+        "A005",
+        "R013",
+        "R014",
+        "W007",
+        "R008",
+        "R010",
+        "P005"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "A002",
+        "A003",
+        "A004",
+        "R013",
+        "R014",
+        "W007",
+        "R008",
+        "R010"
+      ],
       "requirement": "Verify caller before private data; all agent tool calls have source and trace; unsupported info escalates to human.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF13",
       "title": "Social content → campaign → lead attribution",
       "touchpoints": "M003/M004 → M006 → M005/M007/M008 → M017 → R013 → R009 → B005",
+      "relatedScreenIds": [
+        "M003",
+        "M004",
+        "M006",
+        "M005",
+        "M007",
+        "M008",
+        "M017",
+        "R013",
+        "R009",
+        "B005"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "M003",
+        "M006",
+        "M005",
+        "M017",
+        "R013",
+        "B005"
+      ],
       "requirement": "Content version approved; ad spend gated by budget/owner; analytics is aggregated, no health-condition audiences from identifiable patient records.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF14",
       "title": "Patient complaint and service recovery",
       "touchpoints": "P013/A004 → A006/A007 → O006/O012 → responsible R/F/L/B screen → customer follow-up → close with resolution evidence",
+      "relatedScreenIds": [
+        "P013",
+        "A004",
+        "A006",
+        "A007",
+        "O006",
+        "O012"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "A004",
+        "A006",
+        "A007",
+        "O006"
+      ],
       "requirement": "Every issue has owner, due time, communication log and reopen option.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     },
     {
       "id": "WF15",
       "title": "Staff/centre/day closing & continuity",
       "touchpoints": "O005/F014 → R018 → B009 → L001/L002 → O002/O006 → O016",
+      "relatedScreenIds": [
+        "O005",
+        "F014",
+        "R018",
+        "B009",
+        "L001",
+        "L002",
+        "O002",
+        "O006",
+        "O016"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "O005",
+        "B009",
+        "O006"
+      ],
       "requirement": "; reconcile assigned jobs, unhandled samples, cash variance and outage fallback before closing. Offline events sync with duplicate/conflict review.",
       "status": "NOT_ASSESSED",
-      "evidence": "Existing screen-level evidence must be mapped to every workflow assertion before promotion."
+      "evidence": "Candidate screen-path evidence is listed separately and must be checked against every workflow assertion before promotion."
     }
   ],
   "acceptanceScenarios": [
@@ -3884,8 +4142,20 @@
       "id": "ACC-001",
       "description": "Website test search, filter, detail and package variant",
       "expectedEvidence": "Correct approved catalog/price version with Metropolis mapping",
+      "relatedScreenIds": [
+        "W003",
+        "W004",
+        "W005",
+        "W006"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "W003",
+        "W004",
+        "W005",
+        "W006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -3897,8 +4167,22 @@
       "id": "ACC-002",
       "description": "Test catalogue update/expiry",
       "expectedEvidence": "Old booked order retains price snapshot; new price only after approval",
+      "relatedScreenIds": [
+        "W003",
+        "W004",
+        "W005",
+        "W006",
+        "R009",
+        "S008"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "W003",
+        "W004",
+        "W005",
+        "W006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -3910,8 +4194,26 @@
       "id": "ACC-003",
       "description": "Lead creation from website, phone and social",
       "expectedEvidence": "One deduplicated CRM lead and preserved attribution",
+      "relatedScreenIds": [
+        "W007",
+        "W018",
+        "W019",
+        "W020",
+        "W021",
+        "R013",
+        "R014"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "W007",
+        "W018",
+        "W019",
+        "W020",
+        "W021",
+        "R013",
+        "R014"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -3923,8 +4225,16 @@
       "id": "ACC-004",
       "description": "First-time patient registration",
       "expectedEvidence": "Duplicate check, identity verification, consent, permanent Rudra ID",
+      "relatedScreenIds": [
+        "W016",
+        "R004",
+        "R002"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "R002"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -3936,8 +4246,13 @@
       "id": "ACC-005",
       "description": "Family member linking",
       "expectedEvidence": "Separate IDs, adult access consent, revoke works",
+      "relatedScreenIds": [
+        "P003",
+        "P004"
+      ],
+      "existingFunctionalEvidenceScreenIds": [],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -3949,8 +4264,19 @@
       "id": "ACC-006",
       "description": "Cross-patient/cross-centre access attempt",
       "expectedEvidence": "Server denies all unauthorized reads/writes and logs denied attempt",
+      "relatedScreenIds": [
+        "R002",
+        "P004",
+        "P009",
+        "L003",
+        "B006"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "R002",
+        "B006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -3962,8 +4288,21 @@
       "id": "ACC-007",
       "description": "Website booking from enquiry to confirmation",
       "expectedEvidence": "Creates exactly one appointment/order, with payment-independent lifecycle",
+      "relatedScreenIds": [
+        "W007",
+        "W008",
+        "W010",
+        "R007",
+        "R009"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "W007",
+        "W008",
+        "W010",
+        "R007"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -3975,8 +4314,16 @@
       "id": "ACC-008",
       "description": "Manual home-visit fee ₹0/75/99/150/custom",
       "expectedEvidence": "Correct authorized quote, separated fee, explanation and audit",
+      "relatedScreenIds": [
+        "B002",
+        "B003",
+        "R017"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "B003"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -3988,8 +4335,18 @@
       "id": "ACC-009",
       "description": "Metropolis catalogue price integrity",
       "expectedEvidence": "No unapproved test markup; active promo eligibility verified",
+      "relatedScreenIds": [
+        "W003",
+        "W005",
+        "R016",
+        "S008"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "W003",
+        "W005"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4001,8 +4358,18 @@
       "id": "ACC-010",
       "description": "Double submit booking/payment",
       "expectedEvidence": "Idempotent, exactly one business order/payment entry",
+      "relatedScreenIds": [
+        "W007",
+        "B005",
+        "B006"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "W007",
+        "B005",
+        "B006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4014,8 +4381,16 @@
       "id": "ACC-011",
       "description": "Staff acceptance/en-route/arrival/collection",
       "expectedEvidence": "Event chronology, staff ID and correct patient-facing projection",
+      "relatedScreenIds": [
+        "F004",
+        "F006",
+        "F007",
+        "F008",
+        "F010"
+      ],
+      "existingFunctionalEvidenceScreenIds": [],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4027,8 +4402,14 @@
       "id": "ACC-012",
       "description": "Field device offline and sync",
       "expectedEvidence": "No duplicate collection, conflicts reviewed, sensitive cache constrained",
+      "relatedScreenIds": [
+        "F015",
+        "F001",
+        "F002"
+      ],
+      "existingFunctionalEvidenceScreenIds": [],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4040,8 +4421,16 @@
       "id": "ACC-013",
       "description": "Sample scan and branch receipt",
       "expectedEvidence": "Receiver checks identity, custody event correctly attributed",
+      "relatedScreenIds": [
+        "F011",
+        "L003",
+        "L006"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "L006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4053,8 +4442,15 @@
       "id": "ACC-014",
       "description": "Sample rejection and recollection",
       "expectedEvidence": "Rejection reason recorded, new sample ID and patient-safe update",
+      "relatedScreenIds": [
+        "L004",
+        "L010",
+        "F002",
+        "F008"
+      ],
+      "existingFunctionalEvidenceScreenIds": [],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4066,8 +4462,14 @@
       "id": "ACC-015",
       "description": "Unauthorized fabricated lab-processing button",
       "expectedEvidence": "Blocked; verified Metropolis source needed to mark confirmed",
+      "relatedScreenIds": [
+        "L009",
+        "L011",
+        "L016"
+      ],
+      "existingFunctionalEvidenceScreenIds": [],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4079,8 +4481,13 @@
       "id": "ACC-016",
       "description": "Manual partner status with evidence",
       "expectedEvidence": "Clear staff-verified source/time, auditable, not falsely API-confirmed",
+      "relatedScreenIds": [
+        "L009",
+        "L016"
+      ],
+      "existingFunctionalEvidenceScreenIds": [],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4092,8 +4499,13 @@
       "id": "ACC-017",
       "description": "Optional Metropolis import with duplicate rows",
       "expectedEvidence": "Quarantine/preview/dedupe, no overwrite of authoritative corrections",
+      "relatedScreenIds": [
+        "L012",
+        "L008"
+      ],
+      "existingFunctionalEvidenceScreenIds": [],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4105,8 +4517,17 @@
       "id": "ACC-018",
       "description": "Lab API status arrives after manual verification",
       "expectedEvidence": "Merge and provenance, no duplicate patient notification",
+      "relatedScreenIds": [
+        "L012",
+        "L009",
+        "L016",
+        "A013"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "A013"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4118,8 +4539,15 @@
       "id": "ACC-019",
       "description": "Partial report / revised report",
       "expectedEvidence": "Versioned secure docs, superseded controlled links, notifications",
+      "relatedScreenIds": [
+        "L013",
+        "L014",
+        "L015",
+        "P009"
+      ],
+      "existingFunctionalEvidenceScreenIds": [],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4131,8 +4559,16 @@
       "id": "ACC-020",
       "description": "Report access by unrelated patient/marketing agent",
       "expectedEvidence": "Denied and audited",
+      "relatedScreenIds": [
+        "P009",
+        "L014",
+        "A004"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "A004"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4144,8 +4580,16 @@
       "id": "ACC-021",
       "description": "Report link via WhatsApp",
       "expectedEvidence": "Verified recipient, secure expiry/identity verification, consent",
+      "relatedScreenIds": [
+        "P009",
+        "A013",
+        "A010"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "A013"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4157,8 +4601,19 @@
       "id": "ACC-022",
       "description": "Both invoice issuing modes",
       "expectedEvidence": "Legally correct issuer reference, no duplicate tax invoice",
+      "relatedScreenIds": [
+        "B002",
+        "B004",
+        "B005",
+        "B006",
+        "P010"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "B005",
+        "B006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4170,8 +4625,18 @@
       "id": "ACC-023",
       "description": "Refund with insufficient permission",
       "expectedEvidence": "Approval required, no unapproved fund movement",
+      "relatedScreenIds": [
+        "B007",
+        "B006",
+        "B015",
+        "O006"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "B006",
+        "O006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4183,8 +4648,16 @@
       "id": "ACC-024",
       "description": "Daily cash close",
       "expectedEvidence": "UPI/cash/gateway matches or discrepancy case opened",
+      "relatedScreenIds": [
+        "B009",
+        "B006"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "B009",
+        "B006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4196,8 +4669,16 @@
       "id": "ACC-025",
       "description": "Corporate program employee privacy",
       "expectedEvidence": "Employer sees scoped operational aggregate, not unrelated personal reports",
+      "relatedScreenIds": [
+        "C009",
+        "C008",
+        "B012"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "C008"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4209,8 +4690,17 @@
       "id": "ACC-026",
       "description": "Marketing member with draft-only scope",
       "expectedEvidence": "Can draft, cannot publish/spend/export beyond permission",
+      "relatedScreenIds": [
+        "M003",
+        "M006",
+        "M007"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "M003",
+        "M006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4222,8 +4712,19 @@
       "id": "ACC-027",
       "description": "Publish post after edit to approved draft",
       "expectedEvidence": "New version must be reapproved; stale approval invalid",
+      "relatedScreenIds": [
+        "M003",
+        "M005",
+        "M006",
+        "M007"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "M003",
+        "M005",
+        "M006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4235,8 +4736,17 @@
       "id": "ACC-028",
       "description": "Ads manager requests more than ceiling",
       "expectedEvidence": "Owner authorization required, event audited",
+      "relatedScreenIds": [
+        "M012",
+        "M013",
+        "O006"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "M012",
+        "O006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4248,8 +4758,17 @@
       "id": "ACC-029",
       "description": "Opted-out patient in outbound AI/WhatsApp campaign",
       "expectedEvidence": "Excluded from send/call; no prohibited contact",
+      "relatedScreenIds": [
+        "A002",
+        "A010",
+        "A013"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "A002",
+        "A013"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4261,8 +4780,16 @@
       "id": "ACC-030",
       "description": "Web/WhatsApp/voice AI wrong or uncertain query",
       "expectedEvidence": "Safe fallback and accountable human handoff",
+      "relatedScreenIds": [
+        "A001",
+        "A004",
+        "A005"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "A004"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4274,8 +4801,15 @@
       "id": "ACC-031",
       "description": "AI cannot diagnose, interpret critical results or expose private report",
       "expectedEvidence": "Safety boundary enforced with clinical escalation",
+      "relatedScreenIds": [
+        "A001",
+        "A009",
+        "L017",
+        "P009"
+      ],
+      "existingFunctionalEvidenceScreenIds": [],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4287,8 +4821,19 @@
       "id": "ACC-032",
       "description": "Failed external API / no Metropolis access",
       "expectedEvidence": "Rudra booking/CRM/manual workflows remain functional; external status pending",
+      "relatedScreenIds": [
+        "S006",
+        "S007",
+        "L012",
+        "W007",
+        "R013"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "W007",
+        "R013"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4300,8 +4845,16 @@
       "id": "ACC-033",
       "description": "Missed job threshold",
       "expectedEvidence": "Escalation to correct role with time-stamped ownership",
+      "relatedScreenIds": [
+        "F012",
+        "O006",
+        "O007"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "O006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4313,8 +4866,16 @@
       "id": "ACC-034",
       "description": "Staff shift handover and pending cases",
       "expectedEvidence": "Open jobs remain owned and visible to incoming shift",
+      "relatedScreenIds": [
+        "R018",
+        "O005",
+        "F014"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "O005"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4326,8 +4887,13 @@
       "id": "ACC-035",
       "description": "Backup/restore drill",
       "expectedEvidence": "Verified restoration with access, integrity and event consistency",
+      "relatedScreenIds": [
+        "O016",
+        "S012"
+      ],
+      "existingFunctionalEvidenceScreenIds": [],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4339,8 +4905,16 @@
       "id": "ACC-036",
       "description": "Critical-result protocol",
       "expectedEvidence": "Qualified clinical escalation, acknowledged evidence, no bot diagnosis",
+      "relatedScreenIds": [
+        "L017",
+        "A009",
+        "O006"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "O006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4352,8 +4926,14 @@
       "id": "ACC-037",
       "description": "Patient-friendly timeline latency",
       "expectedEvidence": "Actual event updates appropriate projections without manual copying",
+      "relatedScreenIds": [
+        "P005",
+        "L016",
+        "R006"
+      ],
+      "existingFunctionalEvidenceScreenIds": [],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4365,8 +4945,19 @@
       "id": "ACC-038",
       "description": "Communications deduplication",
       "expectedEvidence": "No duplicate SMS/WhatsApp/call for retrying same event",
+      "relatedScreenIds": [
+        "A002",
+        "A003",
+        "A010",
+        "A013"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "A002",
+        "A003",
+        "A013"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4378,8 +4969,17 @@
       "id": "ACC-039",
       "description": "Content metadata rights/patient photos",
       "expectedEvidence": "Publishing requires approved rights and appropriate consent",
+      "relatedScreenIds": [
+        "M004",
+        "M006",
+        "W023",
+        "W024"
+      ],
+      "existingFunctionalEvidenceScreenIds": [
+        "M006"
+      ],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
@@ -4391,14 +4991,126 @@
       "id": "ACC-040",
       "description": "Release gates",
       "expectedEvidence": "Every screen has UI + API + security + workflow + mobile evidence before Done",
+      "relatedScreenIds": [],
+      "existingFunctionalEvidenceScreenIds": [],
       "status": "NOT_ASSESSED",
-      "existingCoverage": "Screen-level historical evidence may apply; scenario-level assertion mapping is not yet recorded.",
+      "existingCoverage": "Related screen IDs are a working crosswalk. Listed prior screen paths are candidate evidence and must be mapped to each scenario assertion.",
       "missingCoverage": "Map existing evidence to each expected assertion, then test only uncovered behavior.",
       "environment": "Historical CI evidence / isolated synthetic CI; exact scenario environment pending reconciliation.",
       "lastTestedCommit": null,
       "result": "Not assessed against all scenario criteria.",
       "evidenceLink": null,
       "externalBlockers": "See the relevant screen's external or policy blockers in the canonical implementation matrix."
+    }
+  ],
+  "trackedDefectsAndReleaseTasks": [
+    {
+      "id": "SEC-01",
+      "severityAndCategory": "High / security scan",
+      "capability": "PR #11 full-history secret scan",
+      "observedState": "Nine historical `generic-api-key` detections point to UUID-format idempotency fixtures in test files, not provider credentials. GitHub Actions fingerprints identify the original commit and exact lines.",
+      "resolutionEvidence": "Added nine exact fingerprints only in `.gitleaksignore`; no path/rule-wide exclusion. `scripts/gitleaks-disposition.test.mjs` locks the allowlist to those exact values. Run 201's full-history scan passed with this exact list; scanner and other rules remain enabled.",
+      "status": "CI disposition verified; any additional finding remains blocking.",
+      "ownerAndClosureCriteria": "Security reviewer: independently review the nine source contexts and approve this narrowly scoped disposition. Close after recorded security review; CI success alone is not reviewer approval."
+    },
+    {
+      "id": "SEC-02",
+      "severityAndCategory": "Critical/high / dependencies",
+      "capability": "Production and development dependency trees",
+      "observedState": "CI identified vulnerable `cross-spawn` 7.0.6 and `minimatch` 11.0.3; production audit also found legacy `glob`/`rimraf` via ExcelJS to unzipper to fstream.",
+      "resolutionEvidence": "Compatible overrides use `cross-spawn` 7.1.2 and `minimatch` 11.0.10; ExcelJS uses `unzipper` 0.12.5, removing the legacy chain. Clean install, full and production audits, full tests, lint, typecheck, build and both GitHub workflow audits passed at `11b33b3`.",
+      "status": "Engineering remediation verified.",
+      "ownerAndClosureCriteria": "Keep supported versions; reopen for new audit/advisory findings. Formal release security review remains separate."
+    },
+    {
+      "id": "APP-01",
+      "severityAndCategory": "Medium / frontend-server boundary",
+      "capability": "S008 catalogue workbook import",
+      "observedState": "Client catalogue code imported the server ExcelJS parser; Turbopack attempted to bundle an optional AWS dependency in client SSR and failed production build.",
+      "resolutionEvidence": "Moved parsing to same-origin authenticated centre-scoped server endpoint, 1 MB size limit, formula/multi-sheet validation; ExcelJS is server external. Focused route/parser tests, full local suite, production build and full GitHub CI passed at `11b33b3`.",
+      "status": "Fixed and CI-verified.",
+      "ownerAndClosureCriteria": "Reopen only if parser boundary or upload contract changes."
+    },
+    {
+      "id": "DB-01",
+      "severityAndCategory": "High / migration safety",
+      "capability": "Persistent development DB upgrade",
+      "observedState": "Source includes migrations through 0102. The development DB was last reported at 0093 and was not queried or changed in this closeout.",
+      "resolutionEvidence": "Empty disposable-schema 0093-to-0102 migration rehearsal passed in GitHub Actions. A separate populated synthetic schema/document/key recovery drill also passes; see REC-01.",
+      "status": "Open; persistent development DB unmodified.",
+      "ownerAndClosureCriteria": "Database owner: verify current migration state, backup, preflight, populated-data upgrade/forward-recovery plan and explicit migration approval before any persistent change."
+    },
+    {
+      "id": "REC-01",
+      "severityAndCategory": "High / recovery",
+      "capability": "PostgreSQL, encrypted private documents and encryption keys",
+      "observedState": "Production and populated persistent-development recovery are not qualified.",
+      "resolutionEvidence": "Existing CI integration backs up a populated disposable schema containing synthetic linked records, copies an encrypted/quarantined report, backs up/restores test-only key material, restores into a separate schema, checks row/link/audit/integrity evidence and confirms report access remains denied (423). The `7ae006a` full CI suite passed 1,039/1,039 tests across 261 files, including this restore integration. No persistent database or real key was used.",
+      "status": "Synthetic combined recovery drill verified; persistent/production qualification open.",
+      "ownerAndClosureCriteria": "Security/operations: use this CI drill as the synthetic baseline; separately qualify authorized populated-data backup, key custody, restore permissions, RPO/RTO and production recovery plan."
+    },
+    {
+      "id": "SCAN-01",
+      "severityAndCategory": "High / clinical data security",
+      "capability": "Report upload and access",
+      "observedState": "Encrypted quarantine is implemented; genuine malware-scanner qualification is not established.",
+      "resolutionEvidence": "Scanner-unavailable/fail-closed behavior is covered by prior synthetic tests; no scanner service was qualified in this execution.",
+      "status": "Restricted.",
+      "ownerAndClosureCriteria": "Security/clinical operations: qualify an authorized isolated malware scanner and document release policy before any patient report release."
+    },
+    {
+      "id": "PRIV-01",
+      "severityAndCategory": "High / privacy and identity",
+      "capability": "P001–P016 patient/family access, report entry and account recovery",
+      "observedState": "Patient identity proofing, representative authority, adult-family boundaries, consent, recovery and sensitive-data access policy are not approved.",
+      "resolutionEvidence": "Synthetic staff sessions do not establish patient identity. Patient login/data access remains disabled.",
+      "status": "Restricted by policy.",
+      "ownerAndClosureCriteria": "Privacy/product owner: approve identity, consent, family authority, MFA/session and recovery policies; then implement and test their precise permissions."
+    },
+    {
+      "id": "CLN-01",
+      "severityAndCategory": "High / clinical operations",
+      "capability": "Collection, specimen receipt, report release and critical results",
+      "observedState": "Clinical collection checklist, labeling/barcode standard, authorized receipt SOP, report release criteria and critical-result protocol are not approved.",
+      "resolutionEvidence": "Software preserves separate staff-recorded and physical/provider events; no procedure or clinical approval was fabricated.",
+      "status": "Restricted by clinical authorization.",
+      "ownerAndClosureCriteria": "Clinical owner: approve SOPs, qualified roles, evidence requirements and escalation/release criteria; then execute supervised validation."
+    },
+    {
+      "id": "FIN-01",
+      "severityAndCategory": "High / legal and finance",
+      "capability": "B001–B015 invoices, refunds and settlement",
+      "observedState": "Internal quote/charge/payment evidence paths exist, but legal issuer/tax responsibility, provider settlement and refund authority are unresolved.",
+      "resolutionEvidence": "Synthetic payment evidence remains `RECORDED`; no bank settlement, legal invoice or real refund was claimed.",
+      "status": "Restricted by policy/provider.",
+      "ownerAndClosureCriteria": "Finance/legal owner: approve issuer/tax/settlement/refund rules and authorized provider contracts; implement only after approval."
+    },
+    {
+      "id": "EXT-01",
+      "severityAndCategory": "High / external integration",
+      "capability": "Metropolis and payment/messaging/voice/AI/social providers",
+      "observedState": "External permissions, data-use contracts, schemas, credentials and provider qualification are absent or unverified.",
+      "resolutionEvidence": "Manual-first workflows and draft governance remain; no external provider was activated.",
+      "status": "Restricted.",
+      "ownerAndClosureCriteria": "Integration owner: supply approved contract, scope, test credentials and security review for each provider before activation."
+    },
+    {
+      "id": "OPS-01",
+      "severityAndCategory": "Medium / missing domain contracts",
+      "capability": "O001–O016 inventory, service capacity, SLA, quality/CAPA, SOP/training and procurement",
+      "observedState": "Some operational functions lack approved domain rules and/or complete persistence/API contracts; a screen route does not establish stock, attendance or purchasing.",
+      "resolutionEvidence": "Existing roster, task and audit paths have scoped synthetic browser evidence. No unsupported stock, payroll or purchasing state was invented.",
+      "status": "Engineering work plus policy dependencies remain.",
+      "ownerAndClosureCriteria": "Operations/product: prioritize approved domain schemas and permissions; close each capability with persistence, audit, concurrency and browser evidence."
+    },
+    {
+      "id": "ACCEPT-01",
+      "severityAndCategory": "High / acceptance evidence",
+      "capability": "All 178 screens",
+      "observedState": "The evidence register now consolidates historic browser results, but 108 screens have no browser entry; approved visual references and full accessibility/Owner/QA review are not evidenced for the complete product.",
+      "resolutionEvidence": "S012 separately reports functional paths, route-only checks, restrictions and no-browser evidence. The historical ledger does not claim rerun-on-HEAD.",
+      "status": "Open.",
+      "ownerAndClosureCriteria": "Product/QA: review screen-specific requirements, approved designs, keyboard/screen-reader/responsive behavior and record actual acceptance. Keep technical completion and Owner/QA approval distinct."
     }
   ]
 }
