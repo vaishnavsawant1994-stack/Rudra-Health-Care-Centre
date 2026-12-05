@@ -602,7 +602,7 @@
   },
   "evidenceSource": {
     "generator": "scripts/reconcile-screen-inventory.mjs",
-    "sourceRevision": "ed12c8b5de6280183f3d18df48f89b7eb5319eb0",
-    "matrixSha256": "a0c3804a95c9c93459f7122351502cb654c01df23476dba7643adf08a7bc279d"
+    "sourceRevision": "3fdde545ee25842379260d2f4fb1f185c22623fb",
+    "matrixSha256": "9e5afe7e40372e1c4f98fa4483b0e340fed5efbdfadba0ecfc431fdb9bc3cb3e"
   }
 }

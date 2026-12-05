@@ -5,7 +5,7 @@
     "path": "docs/SCREEN_SPEC_178.md",
     "sha256": "27c93e0b94a375a252b5ca784c6445eb63299f66285b863249883b097bfa11ed"
   },
-  "repositoryHead": "ed12c8b5de6280183f3d18df48f89b7eb5319eb0",
+  "repositoryHead": "3fdde545ee25842379260d2f4fb1f185c22623fb",
   "evidenceScope": "source-reference and route-mapping only; not functional, QA, visual or acceptance proof",
   "screens": [
     {
@@ -56,6 +56,16 @@
           "path": "src/app/api/catalogue/import/route.ts",
           "sha256": "e0eb0fd9d5732b87f561a953d51042e388bd52786d8a903818854ac159413ebc",
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
         },
         {
           "path": "src/app/api/catalogue/route.ts",
@@ -214,6 +224,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -353,6 +373,16 @@
           "path": "src/app/api/catalogue/import/route.ts",
           "sha256": "e0eb0fd9d5732b87f561a953d51042e388bd52786d8a903818854ac159413ebc",
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
         },
         {
           "path": "src/app/api/catalogue/route.ts",
@@ -516,6 +546,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -675,6 +715,16 @@
           "path": "src/app/api/catalogue/import/route.ts",
           "sha256": "e0eb0fd9d5732b87f561a953d51042e388bd52786d8a903818854ac159413ebc",
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
         },
         {
           "path": "src/app/api/catalogue/route.ts",
@@ -838,6 +888,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -999,6 +1059,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -1143,6 +1213,16 @@
           "path": "src/app/api/catalogue/import/route.ts",
           "sha256": "e0eb0fd9d5732b87f561a953d51042e388bd52786d8a903818854ac159413ebc",
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
         },
         {
           "path": "src/app/api/catalogue/route.ts",
@@ -1296,6 +1376,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -1447,6 +1537,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -1596,6 +1696,16 @@
           "path": "src/app/api/catalogue/import/route.ts",
           "sha256": "e0eb0fd9d5732b87f561a953d51042e388bd52786d8a903818854ac159413ebc",
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
         },
         {
           "path": "src/app/api/catalogue/route.ts",
@@ -1757,6 +1867,16 @@
           "path": "src/app/api/catalogue/import/route.ts",
           "sha256": "e0eb0fd9d5732b87f561a953d51042e388bd52786d8a903818854ac159413ebc",
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
         },
         {
           "path": "src/app/api/catalogue/route.ts",
@@ -1945,6 +2065,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -2121,6 +2251,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -2270,6 +2410,16 @@
           "path": "src/app/api/catalogue/import/route.ts",
           "sha256": "e0eb0fd9d5732b87f561a953d51042e388bd52786d8a903818854ac159413ebc",
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
         },
         {
           "path": "src/app/api/catalogue/route.ts",
@@ -2438,6 +2588,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -2589,6 +2749,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -2738,6 +2908,16 @@
           "path": "src/app/api/catalogue/import/route.ts",
           "sha256": "e0eb0fd9d5732b87f561a953d51042e388bd52786d8a903818854ac159413ebc",
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
         },
         {
           "path": "src/app/api/catalogue/route.ts",
@@ -2894,6 +3074,16 @@
           "path": "src/app/api/catalogue/import/route.ts",
           "sha256": "e0eb0fd9d5732b87f561a953d51042e388bd52786d8a903818854ac159413ebc",
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
         },
         {
           "path": "src/app/api/catalogue/route.ts",
@@ -3062,6 +3252,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -3211,6 +3411,16 @@
           "path": "src/app/api/catalogue/import/route.ts",
           "sha256": "e0eb0fd9d5732b87f561a953d51042e388bd52786d8a903818854ac159413ebc",
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
         },
         {
           "path": "src/app/api/catalogue/route.ts",
@@ -3369,6 +3579,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -3523,6 +3743,16 @@
           "path": "src/app/api/catalogue/import/route.ts",
           "sha256": "e0eb0fd9d5732b87f561a953d51042e388bd52786d8a903818854ac159413ebc",
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
         },
         {
           "path": "src/app/api/catalogue/route.ts",
@@ -3686,6 +3916,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -3847,6 +4087,16 @@
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
         },
         {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
+        },
+        {
           "path": "src/app/api/catalogue/route.ts",
           "sha256": "bc48a1b31f2006b762825f08f8471fe6aca46b57984f17a6dc83ff084180f5f5",
           "sourceModifiedAt": "2026-10-29T22:36:33.000Z"
@@ -4001,6 +4251,16 @@
           "path": "src/app/api/catalogue/import/route.ts",
           "sha256": "e0eb0fd9d5732b87f561a953d51042e388bd52786d8a903818854ac159413ebc",
           "sourceModifiedAt": "2026-10-28T19:02:15.668Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.test.ts",
+          "sha256": "bafb74a008f72a10b8f7f4e8c2effe88bda8bb0058d5c02cfad023f5cf6bc06c",
+          "sourceModifiedAt": "2026-12-05T06:37:55.651Z"
+        },
+        {
+          "path": "src/app/api/catalogue/import/workbook/route.ts",
+          "sha256": "f998a55d011cf86cc6101e23097cb07de08eb6fad7d3066d69636edd2e95fce3",
+          "sourceModifiedAt": "2026-12-05T06:35:40.326Z"
         },
         {
           "path": "src/app/api/catalogue/route.ts",
@@ -11411,8 +11671,8 @@
         },
         {
           "path": "src/components/catalogue/catalogue-workbench.tsx",
-          "sha256": "890e5469637ebb122eb79af051607dda910ccc3cd068882f294164ca990fe5fe",
-          "sourceModifiedAt": "2026-11-26T06:57:25.426Z"
+          "sha256": "aa99edc1441f02332277ea46f948e5def178f03d684e811aa3a94e1380c62fb2",
+          "sourceModifiedAt": "2026-12-05T06:34:39.933Z"
         }
       ]
     },

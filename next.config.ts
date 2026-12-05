@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
+  serverExternalPackages: ["exceljs"],
   experimental: { cpus: 2 },
   cacheComponents: true,
   partialPrefetching: true,
