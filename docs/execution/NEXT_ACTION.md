@@ -1,45 +1,24 @@
-# Next executable task
+# Next executable Rudra Health OS engineering task
 
-## Task
+**Latest verified code:** `e554044` (W024 sharing and truthful pending review provenance).
+**Latest verified tracker commit:** `5302890` (full master completion checklist).
+**Verification:** push CI [47666207156](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47666207156) and PR CI [47666211868](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47666211868) passed all four jobs, including authenticated Chromium.
+**Branch:** `codex/rudra-review-8055f48` (PR #11, draft; no merge or deployment).
 
-**Public website functional acceptance reconciliation (W001–W026).**
+## Active next task — O010 inventory stock domain
 
-## Latest completed checkpoint
+`src/app/inventory/page.tsx` currently renders `Phase10Restricted`: there is no implemented stock item/batch/expiry/movement ledger. `src/app/inventory/purchasing/page.tsx` (O011) similarly lacks supplier and purchase-order contracts.
 
-- Newer checkpoint: commit `69fa3505bbc8685140c75aac207c72ad89b32256`; push run [47537659371](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537659371) and PR run [47537663294](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47537663294) passed all four jobs.
-- Full suite passed 1,039/1,039 across 261 files; Playwright passed 23/23. Lint, typecheck, build, inventory, migration rehearsal, dependency audits and full-history secret scan passed.
-- W010 valid/malformed receipts and W014-W017 restricted states were checked at all six viewports. No protected patient API was called; restricted pages remained disabled.
+1. Inspect the current schema/migrations, role permissions, domain conventions and existing operation tests.
+2. Define the approved, minimal centre-scoped inventory domain contract (items, lots, expiry, append-only receive/issue/transfer/adjust movements, reason/evidence, reconciliation) and identify any genuine owner approval required before activating it.
+3. Implement independent safe contracts and accessible working UI; preserve existing restrictions until the implemented workflow is qualified.
+4. Verify no-negative-stock, idempotent retries, conflicts/concurrent issues, cross-centre denial, audit history, data persistence and responsive keyboard operation in an isolated disposable database with synthetic staff accounts.
+5. Run focused tests and full CI, record exact evidence, mark only completed engineering subitems and proceed to O011 procurement, O008 quality/CAPA and O009 SOP/training.
 
-- Commit `6da3948498db456790071b9178afddb8acf54fb8`; push run [47500949323](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47500949323) and PR run [47500944433](https://github.com/vaishnavsawant1994-stack/Rudra-Health-Care-Centre/actions/runs/47500944433) passed all four jobs.
-- Full suite: 1,039/1,039 tests across 261 files. Playwright: 22/22. Lint, typecheck, production build, inventory, disposable migration rehearsal, dependency audits and full-history secret scan passed.
-- W007/W008 selection and review behavior is checked through the actual UI at 1920, 1366, 1280, 768, 390 and 320px. The test confirms keyboard navigation, retained form data, accurate non-confirmation/payment-unavailable language and no horizontal overflow.
-- Existing W010 HTTP 202, privacy-safe receipt, persisted enquiry and staff CRM handoff evidence remains at its previously tested scope; the latest run does not claim those write checks at every viewport.
-- No screen was promoted to technical completion or Owner/QA acceptance.
+## Important constraints
 
-## Next action
-
-Verify remaining W010 receipt states and W014-W017 restricted explanations/redirect denial, then cover other permitted W001-W026 controls still lacking evidence. Do not retest the catalogue, centre, enquiry or booking paths above without a relevant change or regression reason. Approved design references remain unavailable; visual parity is pending.
-
-## Objective
-
-Use the canonical screen specification, implementation matrix and existing evidence ledger to identify which permitted public controls still lack evidence. Reuse prior catalogue, centre, enquiry and booking evidence. Exercise only uncovered controls and fix confirmed defects in connected groups.
-
-## Required verification
-
-- Public navigation and links, including homepage/About, booking/review/acknowledgement, home-collection information, centre directory/details, and corporate/doctor/partner/contact/FAQ pages.
-- Form validation, persistence and truthful status language where applicable.
-- Keyboard operation, focus visibility, accessible names/errors and desktop/tablet/mobile overflow for changed or not-yet-covered paths.
-- Approved design comparison only where genuine approved references are available; otherwise leave it pending.
-- Preserve payment, patient identity, report access, clinical-content and provider restrictions.
-
-## Completion rule
-
-Record functional verification, technical completion, accessibility/responsive evidence, visual parity and Owner/QA approval independently. Do not promote any screen unless all applicable technical criteria have evidence. Do not change protected Owner/QA fields.
-
-## Execution constraints
-
-- Use synthetic data and isolated test infrastructure only.
-- Never point browser tests at the persistent development database.
-- Do not activate external providers, issue real invoices, collect payments or release reports.
-- Run focused checks for code changes and full CI at a meaningful integration checkpoint.
-- Keep PR #11 draft; push only reviewed, secret-safe changes to the existing review branch.
+- Do not use the persistent development or production DB for synthetic testing; do not migrate it without backup, preflight and explicit approval.
+- Do not fabricate clinical consent, SOP approval, partner receipt, legal invoice, payment or provider integration.
+- Keep all W024 clinical/noindex restrictions. The share control now has scoped browser evidence, but W024 remains technically incomplete and Owner/QA unaccepted.
+- Use `MASTER_TASK_REGISTER.json`, `MASTER_COMPLETION_CHECKLIST.md` and the canonical 178-screen matrix; avoid repeating already passing public browser flows unless relevant code changes.
+- If the inventory contract needs owner decisions, record the blocker and continue with another independent task.

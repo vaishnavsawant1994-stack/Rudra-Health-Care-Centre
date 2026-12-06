@@ -308,7 +308,7 @@ This is a human-readable tracking view of the existing canonical 178-screen back
 
 ## Active engineering continuation
 
-W024: add usable share functionality and display honest missing-clinical-review provenance; do **not** invent a review date or lift the noindex/clinical gate. Code commit `e554044` has been pushed; tests and CI must pass before the scoped change is marked verified.
+W024: add usable share functionality and display honest missing-clinical-review provenance; do **not** invent a review date or lift the noindex/clinical gate. Code commit `e554044` has been pushed; tests and The scoped share control passed Chromium and unit verification in CI run 47666207156; W024 remains incomplete pending authoritative clinical review date, clinical approval, broader accessibility, design parity and Owner/QA.
 
 After W024 CI, tackle the next independent high-impact backlog item, beginning with O010 inventory persistence and authorization reconciliation, then O011 procurement, O008 CAPA and O009 SOP/training. Inspect existing code first to avoid redundant work.
 
