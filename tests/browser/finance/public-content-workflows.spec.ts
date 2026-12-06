@@ -115,6 +115,8 @@ test("health guide, package offer and legal preference journeys use live routes 
     expect(article?.status()).toBe(200);
     await expect(page.getByRole("heading", { level: 1, name: "Preventive health checkups: questions to discuss" })).toBeVisible();
     await expect(page.getByText(/Clinical review pending/)).toBeVisible();
+    await expect(page.getByText(/Clinical review date: Not yet recorded/)).toBeVisible();
+    await expect(page.getByRole("button", { name: "Share this guide" })).toBeVisible();
     await expect(page.getByRole("link", { name: /WHO: Cancer screening and early detection/ })).toHaveAttribute("href", /^https:\/\/www\.who\.int\//);
     await expect(page.getByRole("link", { name: "Published tests" })).toHaveAttribute("href", "/tests");
     await expect(page.getByRole("link", { name: "Find a centre" })).toHaveAttribute("href", "/centres");
@@ -184,3 +186,15 @@ for (const viewport of viewports) {
     }
   });
 }
+
+test("guide share control works by keyboard with a supported browser share implementation", async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, "share", { configurable: true, value: async () => undefined });
+  });
+  await page.goto("/health-guides/preventive-checkups");
+  const share = page.getByRole("button", { name: "Share this guide" });
+  await share.focus();
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("status")).toContainText("Guide shared.");
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
+});
