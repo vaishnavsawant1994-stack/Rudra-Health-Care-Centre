@@ -6,6 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "test:browser:finance": "playwright test --config=playwright.finance.config.ts",
+    "seed:browser:finance": "node scripts/seed-finance-browser.mjs",
+    "register:completion": "node scripts/generate-completion-register.mjs",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
@@ -43,7 +46,7 @@
     "dotenv": "^18.0.9",
     "drizzle-orm": "^0.45.4",
     "exceljs": "^4.4.0",
-    "next": "16.4.3",
+    "next": "16.4.6",
     "pg": "^8.23.1",
     "qrcode.react": "^4.2.0",
     "react": "19.3.0",
@@ -51,6 +54,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@playwright/test": "1.65.1",
     "@eslint/js": "^10.0.1",
     "@next/eslint-plugin-next": "^16.4.3",
     "@tailwindcss/turbopack": "^4",
@@ -69,8 +73,10 @@
   "overrides": {
     "exceljs": {
       "uuid": "^11.1.1",
-      "archiver": "^8.0.0"
+      "archiver": "^8.0.0",
+      "unzipper": "^0.12.5"
     },
-    "minimatch": "^11.0.3"
+    "cross-spawn": "^7.1.2",
+    "minimatch": "^11.0.10"
   }
 }

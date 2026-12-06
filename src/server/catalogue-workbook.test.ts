@@ -7,7 +7,7 @@ async function asArrayBuffer(workbook: ExcelJS.Workbook) {
   return data.buffer.slice(data.byteOffset, data.byteOffset + data.byteLength) as ArrayBuffer;
 }
 
-describe("browser-local Excel catalogue import", () => {
+describe("Excel catalogue workbook parsing", () => {
   it("turns a single sheet into escaped CSV values", async () => {
     const workbook = new ExcelJS.Workbook();
     workbook.addWorksheet("Catalogue").addRows([["service_type", "service_code", "display_name"], ["TEST", "A-1", 'Blood, "basic" panel']]);
